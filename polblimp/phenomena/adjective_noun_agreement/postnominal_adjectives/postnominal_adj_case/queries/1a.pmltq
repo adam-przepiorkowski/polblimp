@@ -1,0 +1,14 @@
+a-node $root := [
+  tag = 'NOUN',
+
+  child a-node $adj := [
+    tag = 'ADJ',
+    deprel = 'amod',
+    member iset [
+    case = $root.iset/case,             
+    number = $root.iset/number,
+    gender = $root.iset/gender,
+    ],
+    ord > $root.ord,
+    ]  
+];

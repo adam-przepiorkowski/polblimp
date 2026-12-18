@@ -1,0 +1,21 @@
+a-node  $root :=[
+  tag in {"VERB", 'AUX'},
+
+  child a-node $noun := [
+    tag in {'NOUN', 'PRON'},
+    deprel = 'obj',
+  ],
+
+  child a-node $adj := [
+    tag = 'ADJ',
+    member iset [           
+    number = $noun.iset/number,
+    gender = $noun.iset/gender,
+    ],
+    
+    child a-node $case := [
+      lemma = 'za',
+      deprel = 'case',
+    ],
+  ],
+];

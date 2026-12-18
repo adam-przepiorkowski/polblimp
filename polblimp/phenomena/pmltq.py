@@ -20,9 +20,10 @@ from phenomena.common import sentence_text, token_trees
 
 API_URL = "https://lindat.mff.cuni.cz/services/pmltq/api/treebanks/{treebank}/query"
 TREEBANKS = {
-    "lfg": "udpl_lfg218",
-    "pdb": "udpl_pdb218",
+    "lfg": "udpl_lfg219",
+    "pdb": "udpl_pdb219",
 }
+
 TOKEN_COLUMNS = (
     "file($token), tree_no($token), $token.ord, $token.form, $token.lemma, "
     "$token.conll/cpos, $token.conll/pos, $token.conll/feat, {head}, "
@@ -87,7 +88,7 @@ def run_query_transforms(
     frames = []
 
     for variant in variants:
-        query = (queries_dir / f"{variant.query_name}.pmltq").read_text()
+        query = (queries_dir / f"{variant.query_name}.pmltq").read_text(encoding="utf-8")
         output_columns = ", ".join(["$root.id", "$root.ord", *(f"${node}.ord" for node in variant.nodes)])
         api_matches = []
         for treebank in treebanks:
@@ -95,6 +96,33 @@ def run_query_transforms(
                 (treebank, match)
                 for match in query_rows(f"{query.rstrip()}\n>> {output_columns}", treebank)
             )
+
+        print(f"\nQUERY: {variant.query_name}")
+
+        for treebank in treebanks:
+            matches = [
+                match
+                for tb, match in api_matches
+                if tb == treebank
+            ]
+
+            ids = {
+                _source_id(treebank, str(match[0]))
+                for match in matches
+            }
+
+            found = ids & sentences_by_id.keys()
+            missing = ids - sentences_by_id.keys()
+
+            print(f"\n{treebank.upper()}")
+            print(f"API matches: {len(matches)}")
+            print(f"Unique sentence IDs: {len(ids)}")
+            print(f"Found locally: {len(found)}")
+            print(f"Missing locally: {len(missing)}")
+
+            if missing:
+                print("Example missing IDs:", list(sorted(missing))[:5])
+
 
         matches_by_index: dict[int, tuple[conllu.TokenList, object, list[object]]] = {}
         for treebank, (root_id, root_ord, *node_ords) in api_matches:

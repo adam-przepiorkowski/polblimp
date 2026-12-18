@@ -7,10 +7,10 @@ from typing import Callable, Optional
 
 import conllu
 import pandas as pd
-from babel.localtime import _win32
+#from babel.localtime import _win32
 from conllu import Token, TokenList
-from torch import _C
-from torch.onnx._internal.fx import _pass
+#from torch import _C
+#from torch.onnx._internal.fx import _pass
 from tqdm import tqdm
 
 from phenomena.morph_dictionary import MorphDictionary

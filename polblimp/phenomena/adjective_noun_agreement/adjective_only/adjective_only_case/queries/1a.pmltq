@@ -1,0 +1,9 @@
+
+a-node $root := [
+  tag = 'NOUN',
+
+  child a-node $adj := [
+    tag = 'ADJ',
+    deprel = 'amod',
+  ]
+]

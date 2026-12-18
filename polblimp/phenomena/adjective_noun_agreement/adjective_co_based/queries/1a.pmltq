@@ -1,0 +1,15 @@
+a-node $root := [
+  member iset [
+  case in {'nom','acc'}, 
+  ],
+  lemma in {'coś', 'nic', 'co', 'cokolwiek', 'cośkolwiek'},
+
+  child a-node $adj := [
+    tag = 'ADJ', 
+    deprel = 'amod',
+    member iset [             
+    number = $root.iset/number,
+    gender = $root.iset/gender,
+    ],
+  ]
+];

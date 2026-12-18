@@ -1,0 +1,10 @@
+a-node $adj := [ 
+  tag = 'ADJ', 
+
+   child a-node $nsubj := [ 
+     deprel in {'nsubj', 'nsubj:pass'}, 
+     member iset [ 
+        case = 'nom', 
+], 
+], 
+];
