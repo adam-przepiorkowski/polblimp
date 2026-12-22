@@ -1,0 +1,375 @@
+dataset,conllu_index,syntactic_sentence,unsyntactic_sentence
+pl_lfg-ud-train.conllu,82,- A ja się nigdy nie przyzwyczaję do tego barbarzyństwa.,- A ja się nigdy przyzwyczaję nie do tego barbarzyństwa.
+pl_lfg-ud-train.conllu,143,A my nic nie robimy.,Nie a my nic robimy.
+pl_lfg-ud-train.conllu,152,A nerwowe ruchy nikomu nie wyszłyby na dobre.,A nerwowe ruchy nikomu wyszłyby nie na dobre.
+pl_lfg-ud-train.conllu,177,A pan nigdy się z nimi nie zetknął?,Nie a pan nigdy się z nimi zetknął?
+pl_lfg-ud-train.conllu,228,A tobie nie powiedział nic o niej?,A tobie powiedział nic nie o niej?
+pl_lfg-ud-train.conllu,239,"A ty, Adam, nic nie kombinuj.","Nie a ty, Adam, nic kombinuj."
+pl_lfg-ud-train.conllu,291,Administrator nic nie powiedział.,Nie administrator nic powiedział.
+pl_lfg-ud-train.conllu,441,Ale nic nie powiedziałem.,Nie ale nic powiedziałem.
+pl_lfg-ud-train.conllu,469,"Ale nikt nie powiedział,że te pumy nie mają młodych?","Nie ale nikt powiedział,że te pumy nie mają młodych?"
+pl_lfg-ud-train.conllu,664,Artur nigdy nie pije.,Nie Artur nigdy pije.
+pl_lfg-ud-train.conllu,729,Basia nie dostała dziś nic na targu.,Basia dostała dziś nic nie na targu.
+pl_lfg-ud-train.conllu,780,Bieda nigdy nie przychodzi sama.,Nie bieda nigdy przychodzi sama.
+pl_lfg-ud-train.conllu,1059,Bóg nigdy nie karał sam występujących przeciwko niemu.,Bóg nigdy karał sam nie występujących przeciwko niemu.
+pl_lfg-ud-train.conllu,1780,Czy naprawdę Dior nie robi nic droższego?,Nie czy naprawdę Dior robi nic droższego?
+pl_lfg-ud-train.conllu,1794,- Czy nie widziała pani nigdy takiego pajacyka?,- Czy widziała nie pani nigdy takiego pajacyka?
+pl_lfg-ud-train.conllu,1796,Czy nikt nie zagrozi złodziejowi.,Czy nikt zagrozi nie złodziejowi.
+pl_lfg-ud-train.conllu,2183,Do końca nie wydała żadnego ze swych wspólników.,Nie do końca wydała żadnego ze swych wspólników.
+pl_lfg-ud-train.conllu,2193,Do niczego nie przyznała się podczas badań.,Do niczego przyznała nie się podczas badań.
+pl_lfg-ud-train.conllu,2202,Do pomocy nie miał nikogo.,Nie do pomocy miał nikogo.
+pl_lfg-ud-train.conllu,2487,Dzielnicy centralnej nie powstydziłaby się żadna ze stolic europejskich.,Dzielnicy centralnej powstydziłaby nie się żadna ze stolic europejskich.
+pl_lfg-ud-train.conllu,2840,- Grzeczność nic nie kosztuje.,- Nie grzeczność nic kosztuje.
+pl_lfg-ud-train.conllu,3008,– i nic się nie działo?,– Nie i nic się działo?
+pl_lfg-ud-train.conllu,3013,I nie ma pan nic do ukrycia.,I ma nie pan nic do ukrycia.
+pl_lfg-ud-train.conllu,3024,- I nikt nie zginie?,- Nie i nikt zginie?
+pl_lfg-ud-train.conllu,3378,"- Jak ciocię kocham, nic nie widać.","- Nie jak ciocię kocham, nic widać."
+pl_lfg-ud-train.conllu,3494,"- Jakby kładli śnieg z dołu do góry, nic by się nie stało.","- Nie jakby kładli śnieg z dołu do góry, nic by się stało."
+pl_lfg-ud-train.conllu,3534,Jakoś nie spodziewam się żadnej z tych trzech rzeczy.,Jakoś spodziewam nie się żadnej z tych trzech rzeczy.
+pl_lfg-ud-train.conllu,3555,Janka nic nie odpowiada i zamyka drzwi.,Nie Janka nic odpowiada i zamyka drzwi.
+pl_lfg-ud-train.conllu,3655,"Jej mąż nigdzie nie pracował, ale nie mieli materialnych kłopotów.","Nie jej mąż nigdzie pracował, ale nie mieli materialnych kłopotów."
+pl_lfg-ud-train.conllu,3658,"Jej nikt nie podskoczy, nawet w Babilonie.","Nie jej nikt podskoczy, nawet w Babilonie."
+pl_lfg-ud-train.conllu,3890,Jutro nigdy nie umiera.,Nie jutro nigdy umiera.
+pl_lfg-ud-train.conllu,3952,Kaczka bez brata nikogo nie ugryzie w łydkę.,Kaczka bez brata nikogo ugryzie nie w łydkę.
+pl_lfg-ud-train.conllu,3953,Kaczka bez brata nikogo nie ugryzie w łydkę.,Kaczka bez brata nikogo ugryzie nie w łydkę.
+pl_lfg-ud-train.conllu,3954,Kaczka bez brata nikogo nie ugryzie w łydkę.,Kaczka bez brata nikogo ugryzie nie w łydkę.
+pl_lfg-ud-train.conllu,4514,Lisiecki nie włączył się w żadną z grup rozmawiających o rajdzie.,Lisiecki włączył nie się w żadną z grup rozmawiających o rajdzie.
+pl_lfg-ud-train.conllu,4977,- Mnie już nic nie zdziwi.,- Nie mnie już nic zdziwi.
+pl_lfg-ud-train.conllu,5543,Na szczęście nigdy nie spotkałam się z tym problemem.,Na szczęście nigdy spotkałam nie się z tym problemem.
+pl_lfg-ud-train.conllu,5544,Na szczęście nikt na nią nie patrzy.,Nie na szczęście nikt na nią patrzy.
+pl_lfg-ud-train.conllu,5573,Na walizki nikt nawet nie spojrzał.,Nie na walizki nikt nawet spojrzał.
+pl_lfg-ud-train.conllu,5789,Nasze działania nie zagrażają nikomu.,Nie nasze działania zagrażają nikomu.
+pl_lfg-ud-train.conllu,5873,"- Nic ci nie zrobi, znam go.","- Nie nic ci zrobi, znam go."
+pl_lfg-ud-train.conllu,5874,Nic go nie obchodzi.,Nie nic go obchodzi.
+pl_lfg-ud-train.conllu,5875,Nic już chyba nie było słychać.,Nie nic już chyba było słychać.
+pl_lfg-ud-train.conllu,5876,Nic lepszego nie mamy.,Nie nic lepszego mamy.
+pl_lfg-ud-train.conllu,5878,Nic nie mogło się z tym równać.,Nie nic mogło się z tym równać.
+pl_lfg-ud-train.conllu,5879,"Nic nie mów, proszę.","Nie nic mów, proszę."
+pl_lfg-ud-train.conllu,5880,- Nic nie mów...,- Nie nic mów...
+pl_lfg-ud-train.conllu,5881,Nic nie mówiła.,Nie nic mówiła.
+pl_lfg-ud-train.conllu,5882,– nic nie mówiła..,– nie nic mówiła..
+pl_lfg-ud-train.conllu,5883,"Nic nie pamiętam, nic nie rozumiem.","Nie nic pamiętam, nic nie rozumiem."
+pl_lfg-ud-train.conllu,5884,Nic nie słyszał.,Nie nic słyszał.
+pl_lfg-ud-train.conllu,5885,Nic nie widać.,Nie nic widać.
+pl_lfg-ud-train.conllu,5886,– nic nie widzi.,– nie nic widzi.
+pl_lfg-ud-train.conllu,5887,– nic nie widzi.,– nie nic widzi.
+pl_lfg-ud-train.conllu,5888,"Nic nie widziałam, nic nie słyszałam.","Nie nic widziałam, nic nie słyszałam."
+pl_lfg-ud-train.conllu,5889,"Nic nie wie, cielęcina.","Nic wie, nie cielęcina."
+pl_lfg-ud-train.conllu,5890,"Nic nie wiem o tym, by po moim aresztowaniu pan mecenas doradzał Barbarze.","Nic wiem nie o tym, by po moim aresztowaniu pan mecenas doradzał Barbarze."
+pl_lfg-ud-train.conllu,5891,Nic nie wychodzi.,Nie nic wychodzi.
+pl_lfg-ud-train.conllu,5892,Nic nie wyczynia.,Nie nic wyczynia.
+pl_lfg-ud-train.conllu,5893,"Nic nie wynika z faktu dosłownego ożywiania tekstu, skoro papier jest jego ostatnim powiernikiem.","Nic wynika nie z faktu dosłownego ożywiania tekstu, skoro papier jest jego ostatnim powiernikiem."
+pl_lfg-ud-train.conllu,5894,Nic nie wypada na zewnątrz.,Nie nic wypada na zewnątrz.
+pl_lfg-ud-train.conllu,5895,"Nic nie wyprawiała, bo nic nie robiła.","Nie nic wyprawiała, bo nic nie robiła."
+pl_lfg-ud-train.conllu,5897,- Nic nie zeznaję.,- Nie nic zeznaję.
+pl_lfg-ud-train.conllu,5898,Nic nie zmieniamy.,Nie nic zmieniamy.
+pl_lfg-ud-train.conllu,5899,– nic nie zrobisz.,– Nie nic zrobisz.
+pl_lfg-ud-train.conllu,5900,- Nic się nie bój.,- Nie nic się bój.
+pl_lfg-ud-train.conllu,5901,Nic się nie pojawia .,Nie nic się pojawia.
+pl_lfg-ud-train.conllu,5902,Nic się nie zmienia.,Nie nic się zmienia.
+pl_lfg-ud-train.conllu,5903,"- ""Nic takiego jeszcze się nie dzieje.""","- Nie ""Nic takiego jeszcze się dzieje."""
+pl_lfg-ud-train.conllu,5904,Nic takiego nie powiedziała.,Nie nic takiego powiedziała.
+pl_lfg-ud-train.conllu,5905,Nic z tego nie rozumiał.,Nie nic z tego rozumiał.
+pl_lfg-ud-train.conllu,5906,Nic z tego nie wyszło.,Nie nic z tego wyszło.
+pl_lfg-ud-train.conllu,5909,Niczego mi nie oszczędzono.,Nie niczego mi oszczędzono.
+pl_lfg-ud-train.conllu,5921,"Nie był nigdy na polowaniu, a całą sympatię rezerwował dla zwierzyny.","Był nigdy nie na polowaniu, a całą sympatię rezerwował dla zwierzyny."
+pl_lfg-ud-train.conllu,5934,"Nie były nigdy wydawane, przechowywaliśmy je w archiwum rodzinnym.","Były nie nigdy wydawane, przechowywaliśmy je w archiwum rodzinnym."
+pl_lfg-ud-train.conllu,5941,- Nie będzie to nic kosztowało.,- Będzie nie to nic kosztowało.
+pl_lfg-ud-train.conllu,5968,"Nie chciałem być niczym, nawet anarchistą.","Chciałem nie być niczym, nawet anarchistą."
+pl_lfg-ud-train.conllu,6085,Nie ma ona już nic do dodania.,Ma nie ona już nic do dodania.
+pl_lfg-ud-train.conllu,6193,"Nie mówił nic, a ona zrozumiała.","Mówił nie nic, a ona zrozumiała."
+pl_lfg-ud-train.conllu,6218,Nie odzywa się nikt.,Odzywa nie się nikt.
+pl_lfg-ud-train.conllu,6314,Nie rozumiałem nawet nic.,Rozumiałem nie nawet nic.
+pl_lfg-ud-train.conllu,6322,Nie rzekła nic na to.,Rzekła nic nie na to.
+pl_lfg-ud-train.conllu,6323,Nie różnią się one niczym.,Różnią nie się one niczym.
+pl_lfg-ud-train.conllu,6394,Nie uważał siebie nigdy za lepszego od obu tych kolegów.,Uważał nie siebie nigdy za lepszego od obu tych kolegów.
+pl_lfg-ud-train.conllu,6409,Nie widzi już nic dalej.,Widzi nie już nic dalej.
+pl_lfg-ud-train.conllu,6430,– nie wiem o żadnym.,– Wiem nie o żadnym.
+pl_lfg-ud-train.conllu,6490,"Nie zajedziesz nigdy, nie odwiedzisz.","Zajedziesz nie nigdy, nie odwiedzisz."
+pl_lfg-ud-train.conllu,6537,Nie zrobiono nic.,Zrobiono nie nic.
+pl_lfg-ud-train.conllu,6678,"Niestety, nikt nie widział złodziei.","Niestety, nikt widział nie złodziei."
+pl_lfg-ud-train.conllu,6715,Nigdy by go nie zmienił.,Nie nigdy by go zmienił.
+pl_lfg-ud-train.conllu,6716,"Nigdy bym nie pomyślał, że spotkam tu kiedyś pana.","Nie nigdy bym pomyślał, że spotkam tu kiedyś pana."
+pl_lfg-ud-train.conllu,6717,"Nigdy jednak nie sprecyzował, jakie zmiany planuje w Rosji.","Nie nigdy jednak sprecyzował, jakie zmiany planuje w Rosji."
+pl_lfg-ud-train.conllu,6719,Nigdy nie była tak ordynarna!,Nie nigdy była tak ordynarna!
+pl_lfg-ud-train.conllu,6720,Nigdy nie było tak wielkie i tak wspaniałe.,Nie nigdy było tak wielkie i tak wspaniałe.
+pl_lfg-ud-train.conllu,6721,Nigdy nie mieszkałem w żadnym schronisku.,Nigdy mieszkałem nie w żadnym schronisku.
+pl_lfg-ud-train.conllu,6722,Nigdy nie starał się być odważnym.,Nigdy starał nie się być odważnym.
+pl_lfg-ud-train.conllu,6723,Nigdy nie umiał być konsekwentny.,Nigdy umiał być nie konsekwentny.
+pl_lfg-ud-train.conllu,6724,"Nigdy nie wiem, czy mam wstać, czy siedzieć.","Nie nigdy wiem, czy mam wstać, czy siedzieć."
+pl_lfg-ud-train.conllu,6725,Nigdy nie wykroczył poza zasady wiary chrześcijańskiej.,Nigdy wykroczył nie poza zasady wiary chrześcijańskiej.
+pl_lfg-ud-train.conllu,6726,Nigdy nie wystąpił w reprezentacji Rumunii.,Nigdy wystąpił nie w reprezentacji Rumunii.
+pl_lfg-ud-train.conllu,6727,"Nigdy nie zostanie rusałką ta, która pokalała swój wianek.","Nigdy zostanie nie rusałką ta, która pokalała swój wianek."
+pl_lfg-ud-train.conllu,6728,Nigdy się nie bał.,Nie nigdy się bał.
+pl_lfg-ud-train.conllu,6729,Nigdy się nie rozumieli.,Nie nigdy się rozumieli.
+pl_lfg-ud-train.conllu,6730,Nigdy tego nie jadłam!,Nie nigdy tego jadłam!
+pl_lfg-ud-train.conllu,6732,- Nigdy wcześniej pan się z nim nie spotkał?,- Nie nigdy wcześniej pan się z nim spotkał?
+pl_lfg-ud-train.conllu,6733,"Nigdy wcześniej w tak wielkiej imprezie sportowej, i tak prestiżowej, nie startowaliśmy.","Nie nigdy wcześniej w tak wielkiej imprezie sportowej, i tak prestiżowej, startowaliśmy."
+pl_lfg-ud-train.conllu,6734,- Nigdy zapalniczkami nie handlowałem.,- Nie nigdy zapalniczkami handlowałem.
+pl_lfg-ud-train.conllu,6736,Nikogo nie naśladuje.,Nie nikogo naśladuje.
+pl_lfg-ud-train.conllu,6737,Nikogo nie odnaleziono.,Nie nikogo odnaleziono.
+pl_lfg-ud-train.conllu,6738,Nikogo nie werbowałam.,Nie nikogo werbowałam.
+pl_lfg-ud-train.conllu,6739,Nikogo nie zmuszamy.,Nie nikogo zmuszamy.
+pl_lfg-ud-train.conllu,6741,– Nikomu nie ufam.,– Nie nikomu ufam.
+pl_lfg-ud-train.conllu,6742,Nikt by tego nie wytrzymał.,Nie nikt by tego wytrzymał.
+pl_lfg-ud-train.conllu,6743,"Nikt dziś na świecie nie wie, że Olgierd zna Małgorzatę.","Nie nikt dziś na świecie wie, że Olgierd zna Małgorzatę."
+pl_lfg-ud-train.conllu,6744,Nikt go tu nie zapraszał!,Nie nikt go tu zapraszał!
+pl_lfg-ud-train.conllu,6745,- Nikt już nie tańczy.,- Nie nikt już tańczy.
+pl_lfg-ud-train.conllu,6746,Nikt już po nim nie popełni takiego błędu.,Nikt już po nim popełni takiego nie błędu.
+pl_lfg-ud-train.conllu,6747,"Nikt mnie raczej nie bierze za jajcarza, z którym można sobie pożartować, prawda?","Nikt mnie raczej bierze nie za jajcarza, z którym można sobie pożartować, prawda?"
+pl_lfg-ud-train.conllu,6748,"Nikt niczego nie wybiera, coś wybiera za nas.","Nie nikt niczego wybiera, coś wybiera za nas."
+pl_lfg-ud-train.conllu,6749,Nikt nie bił?,Nie nikt bił?
+pl_lfg-ud-train.conllu,6750,"Nikt nie domyśla się, co tkwi w środku.","Nikt domyśla nie się, co tkwi w środku."
+pl_lfg-ud-train.conllu,6751,Nikt nie jest doskonały.,Nie nikt jest doskonały.
+pl_lfg-ud-train.conllu,6752,Nikt nie lubi spowiadać się u niego.,Nie nikt lubi spowiadać się u niego.
+pl_lfg-ud-train.conllu,6753,Nikt nie pytał.,Nie nikt pytał.
+pl_lfg-ud-train.conllu,6754,Nikt nie słuchał.,Nie nikt słuchał.
+pl_lfg-ud-train.conllu,6755,Nikt nie uwierzyłby w powodzenie...,Nikt uwierzyłby nie w powodzenie...
+pl_lfg-ud-train.conllu,6756,"Nikt nie wie, jak będzie wyglądać jego życie po życiu.","Nie nikt wie, jak będzie wyglądać jego życie po życiu."
+pl_lfg-ud-train.conllu,6757,Nikt nie zamierzał ustąpić.,Nie nikt zamierzał ustąpić.
+pl_lfg-ud-train.conllu,6759,Nikt nie śmiał zadać pytania.,Nie nikt śmiał zadać pytania.
+pl_lfg-ud-train.conllu,6760,Nikt o nic nie pytał.,Nie nikt o nic pytał.
+pl_lfg-ud-train.conllu,6761,Nikt poza bratem i ojcem nie wiedział.,Nie nikt poza bratem i ojcem wiedział.
+pl_lfg-ud-train.conllu,6762,"Nikt się nie lituje, nie pieści z przyjeżdżającymi na zarobek.","Nie nikt się lituje, nie pieści z przyjeżdżającymi na zarobek."
+pl_lfg-ud-train.conllu,6763,Nikt się nie odezwał.,Nie nikt się odezwał.
+pl_lfg-ud-train.conllu,6764,"- Nikt się nie rozłazi, panie kapralu!","- Nikt się rozłazi, nie panie kapralu!"
+pl_lfg-ud-train.conllu,6765,Nikt się nie zgłasza.,Nie nikt się zgłasza.
+pl_lfg-ud-train.conllu,6766,Nikt tam nie zagląda.,Nie nikt tam zagląda.
+pl_lfg-ud-train.conllu,6768,"Nikt tu nie krzyczał, nikt nie wzywał ratunku.","Nie nikt tu krzyczał, nikt nie wzywał ratunku."
+pl_lfg-ud-train.conllu,6769,"Nikt w klubie nie ukrywał jednak, że to sytuacja tymczasowa.","Nie nikt w klubie ukrywał jednak, że to sytuacja tymczasowa."
+pl_lfg-ud-train.conllu,6770,Nikt wcześniej nie wyszedł do protestujących pielęgniarek.,Nikt wcześniej wyszedł nie do protestujących pielęgniarek.
+pl_lfg-ud-train.conllu,6771,Nikt z ludzi nie ucierpiał podczas wichury.,Nikt z ludzi ucierpiał nie podczas wichury.
+pl_lfg-ud-train.conllu,6772,Nikt z rodziny nie odwiedził jej w czasie choroby ani nie zapytał o pogrzeb.,Nikt z rodziny odwiedził nie jej w czasie choroby ani nie zapytał o pogrzeb.
+pl_lfg-ud-train.conllu,6788,"No dobrze, dobrze, już nic nie mówię.","Nie no dobrze, dobrze, już nic mówię."
+pl_lfg-ud-train.conllu,6807,no nic się nie stało.,Nie no nic się stało.
+pl_lfg-ud-train.conllu,6898,O doktorze Mylo chyba nikt dziś nie pamięta.,Nie o doktorze Mylo chyba nikt dziś pamięta.
+pl_lfg-ud-train.conllu,6927,O treści ich tekstów nic zresztą nie wiem.,Nie o treści ich tekstów nic zresztą wiem.
+pl_lfg-ud-train.conllu,7032,Oczywiście nikt nie pójdzie do pracy.,Oczywiście nikt pójdzie nie do pracy.
+pl_lfg-ud-train.conllu,7296,"- On nigdy nie zjedzie chłopu z drogi, choćby był w próżni.","- On nigdy zjedzie nie chłopu z drogi, choćby był w próżni."
+pl_lfg-ud-train.conllu,7417,"Osobiście nigdy nie żałowałem, iż zostałem historykiem.","Nie osobiście nigdy żałowałem, iż zostałem historykiem."
+pl_lfg-ud-train.conllu,7700,Państwu to nic nie mówi?,Nie państwu to nic mówi?
+pl_lfg-ud-train.conllu,7708,Pestka nigdy dotąd nie pytała o takie rzeczy.,Pestka nigdy dotąd pytała nie o takie rzeczy.
+pl_lfg-ud-train.conllu,8107,Pograć sobie od czasu do czasu nikomu nie zaszkodzi.,Nie pograć sobie od czasu do czasu nikomu zaszkodzi.
+pl_lfg-ud-train.conllu,8215,Polski lud w nic nie wierzy.,Nie polski lud w nic wierzy.
+pl_lfg-ud-train.conllu,8541,Poza bandytami nikt nie zginął.,Nie poza bandytami nikt zginął.
+pl_lfg-ud-train.conllu,8779,Przecież nikt ich z partii nie wyrzucił.,Nie przecież nikt ich z partii wyrzucił.
+pl_lfg-ud-train.conllu,8979,- Przy tobie niczego się nie lękam.,- Nie przy tobie niczego się lękam.
+pl_lfg-ud-train.conllu,9848,Stanisław Mróz prawie nigdy nie rozstawał się z dudami.,Stanisław Mróz prawie nigdy rozstawał nie się z dudami.
+pl_lfg-ud-train.conllu,9955,Struś nic nie szczerzy.,Nie struś nic szczerzy.
+pl_lfg-ud-train.conllu,10140,Sąsiadów nikt sobie nie wybiera.,Nie sąsiadów nikt sobie wybiera.
+pl_lfg-ud-train.conllu,10313,Takiego go nigdy nie widziałem.,Nie takiego go nigdy widziałem.
+pl_lfg-ud-train.conllu,10477,Teraz nie mam nikogo innego na jego miejsce.,Teraz mam nikogo innego nie na jego miejsce.
+pl_lfg-ud-train.conllu,10488,Teraz podwyżce nic już nie stało na przeszkodzie.,Teraz podwyżce nic już stało nie na przeszkodzie.
+pl_lfg-ud-train.conllu,10671,to nam nic nie daje.,Nie to nam nic daje.
+pl_lfg-ud-train.conllu,10682,To niczemu nie służy.,Nie to niczemu służy.
+pl_lfg-ud-train.conllu,10791,- Tobie nic takiego nie grozi.,- Nie tobie nic takiego grozi.
+pl_lfg-ud-train.conllu,11481,"W kłamstwie czy w prawdzie, nie znam nic lepszego niż życie.","Nie w kłamstwie czy w prawdzie, znam nic lepszego niż życie."
+pl_lfg-ud-train.conllu,11522,- W niczym się nie orientuję.,- Nie w niczym się orientuję.
+pl_lfg-ud-train.conllu,11602,W Polsce nikt nie wie.,Nie w Polsce nikt wie.
+pl_lfg-ud-train.conllu,11672,W takich warunkach niczego dobrego nie napiszę.,Nie w takich warunkach niczego dobrego napiszę.
+pl_lfg-ud-train.conllu,12041,Wiele zbrodni nigdy nie zostało ujawnionych.,Nie wiele zbrodni nigdy zostało ujawnionych.
+pl_lfg-ud-train.conllu,12425,Wtedy nikt nas nie zauważy.,Nie wtedy nikt nas zauważy.
+pl_lfg-ud-train.conllu,12831,- Z tą Martą też nic dobrego nie wyjdzie.,- Nie z tą Martą też nic dobrego wyjdzie.
+pl_lfg-ud-train.conllu,12881,- Za nic nie poszłabym.,- Nie za nic poszłabym.
+pl_lfg-ud-train.conllu,12882,Za nic nie zrobię z siebie pajaca.,Za nic zrobię nie z siebie pajaca.
+pl_lfg-ud-train.conllu,13000,Zakaz nic nie mówi o tasakach lub półmetrowych nożach kuchennych...,Zakaz nic mówi nie o tasakach lub półmetrowych nożach kuchennych...
+pl_lfg-ud-train.conllu,13516,Zresztą nazwa ta nigdy nie funkcjonowała na terenach górskich.,Zresztą nazwa ta nigdy funkcjonowała nie na terenach górskich.
+pl_lfg-ud-train.conllu,13701,- Żaden z nich nie zachorował.,- Nie żaden z nich zachorował.
+pl_lfg-ud-train.conllu,13702,Żadna się nie odezwała.,Nie żadna się odezwała.
+pl_lfg-ud-train.conllu,13704,Żadna ze stron procesu nie odwoływała się od wyroku.,Żadna ze stron procesu odwoływała nie się od wyroku.
+pl_lfg-ud-train.conllu,13705,Żadne nie wiedziało.,Nie żadne wiedziało.
+pl_lfg-ud-train.conllu,13749,"Żołnierz nigdy nie wie, kiedy je po raz ostatni.","Nie żołnierz nigdy wie, kiedy je po raz ostatni."
+pl_lfg-ud-dev.conllu,13981,- Czy pani to nic nie mówi?,- Nie czy pani to nic mówi?
+pl_lfg-ud-dev.conllu,14168,"Ireneusz Migdał nigdy nie myślał, że będzie pracował przy zmarłych.","Nie Ireneusz Migdał nigdy myślał, że będzie pracował przy zmarłych."
+pl_lfg-ud-dev.conllu,14181,Ja nic nie robiłam.,Nie ja nic robiłam.
+pl_lfg-ud-dev.conllu,14182,Ja nic o tym nie wiem.,Nie ja nic o tym wiem.
+pl_lfg-ud-dev.conllu,14333,Lecz nikt nie kwapił się zagadać do syna Państwa Środka.,Lecz nikt kwapił nie się zagadać do syna Państwa Środka.
+pl_lfg-ud-dev.conllu,14513,Nic nie dopowiedziała.,Nie nic dopowiedziała.
+pl_lfg-ud-dev.conllu,14514,Nic nie pojmował.,Nie nic pojmował.
+pl_lfg-ud-dev.conllu,14515,Nic nie rozumiem!,Nie nic rozumiem!
+pl_lfg-ud-dev.conllu,14516,Nic nie słabło.,Nie nic słabło.
+pl_lfg-ud-dev.conllu,14517,Niczego nie czuję.,Nie niczego czuję.
+pl_lfg-ud-dev.conllu,14518,Niczego nie zamknie.,Nie niczego zamknie.
+pl_lfg-ud-dev.conllu,14591,Nie wytropiła nigdzie wroga na oko.,Wytropiła nigdzie nie wroga na oko.
+pl_lfg-ud-dev.conllu,14595,- Nie zauważyłem nic takiego.,- Zauważyłem nie nic takiego.
+pl_lfg-ud-dev.conllu,14602,– Niech już tylko pan nic nie opowiada.,– Nie niech już tylko pan nic opowiada.
+pl_lfg-ud-dev.conllu,14621,Nigdy by mężowi coś takiego nie przyszło do głowy!,Nigdy by mężowi coś takiego przyszło nie do głowy!
+pl_lfg-ud-dev.conllu,14622,Nigdy nie cieszył się zaufaniem.,Nigdy cieszył nie się zaufaniem.
+pl_lfg-ud-dev.conllu,14624,Nikogo nie było.,Nie nikogo było.
+pl_lfg-ud-dev.conllu,14625,Nikt mu nie przeszkadzał.,Nie nikt mu przeszkadzał.
+pl_lfg-ud-dev.conllu,14626,"Nikt nas nie zmusi, abyśmy w nim partycypowali.","Nie nikt nas zmusi, abyśmy w nim partycypowali."
+pl_lfg-ud-dev.conllu,14628,Nikt nie otworzył.,Nie nikt otworzył.
+pl_lfg-ud-dev.conllu,14860,Przecież szczeniakowi nikt się nie tłumaczy.,Nie przecież szczeniakowi nikt się tłumaczy.
+pl_lfg-ud-dev.conllu,15036,"Słabo wyszkolone, źle wyposażone, chorowite nie obroni przed nikim.","Nie słabo wyszkolone, źle wyposażone, chorowite obroni przed nikim."
+pl_lfg-ud-dev.conllu,15112,To nie ma nic do rzeczy.,To ma nic nie do rzeczy.
+pl_lfg-ud-dev.conllu,15240,"W pięciu sklepach nic nie znaleziono, przeszukiwania pozostałych trwają.","Nie w pięciu sklepach nic znaleziono, przeszukiwania pozostałych trwają."
+pl_lfg-ud-dev.conllu,15366,"Wyrok, który zapadł, nie zadowolił chyba nikogo.","Nie wyrok, który zapadł, zadowolił chyba nikogo."
+pl_lfg-ud-dev.conllu,15412,"Za pierwszym nic nie widziałam, bo zalałam się łzami już na samym początku.","Nie za pierwszym nic widziałam, bo zalałam się łzami już na samym początku."
+pl_lfg-ud-dev.conllu,15505,Żaden z rozmówców gazety nie podzielił zdania Lema.,Żaden z rozmówców gazety podzielił nie zdania Lema.
+pl_lfg-ud-dev.conllu,15506,Żadna teoria nic tu nie wyjaśni.,Nie żadna teoria nic tu wyjaśni.
+pl_lfg-ud-test.conllu,15581,Ale nigdy już nie przyszedł.,Nie ale nigdy już przyszedł.
+pl_lfg-ud-test.conllu,15755,"Czy nigdy twoje wody nie opadną, nie wyschną?","Nie czy nigdy twoje wody opadną, nie wyschną?"
+pl_lfg-ud-test.conllu,15807,"Dlatego nigdy się ich nie kąpie, bo mogą się przeziębić i zginąć.","Nie dlatego nigdy się ich kąpie, bo mogą się przeziębić i zginąć."
+pl_lfg-ud-test.conllu,15850,Dzisiaj nie będę już pytał nikogo.,Nie dzisiaj będę już pytał nikogo.
+pl_lfg-ud-test.conllu,15924,– i już nas nikt nie przeskoczył..,– Nie i już nas nikt przeskoczył..
+pl_lfg-ud-test.conllu,15931,I nigdy więcej niczego na ten temat nie usłyszeliśmy.,Nie i nigdy więcej niczego na ten temat usłyszeliśmy.
+pl_lfg-ud-test.conllu,15972,Ja nic nie robię?,Nie ja nic robię?
+pl_lfg-ud-test.conllu,15973,"- Ja nic nie słyszę, nie rozumiem.","- Nie ja nic słyszę, nie rozumiem."
+pl_lfg-ud-test.conllu,16203,Myśmy nikomu nie zagrażali.,Nie myśmy nikomu zagrażali.
+pl_lfg-ud-test.conllu,16232,Na siłę nikogo zatrzymywać nie będziemy.,Nie na siłę nikogo zatrzymywać będziemy.
+pl_lfg-ud-test.conllu,16274,Nic nie pomaga psikanie.,Nic pomaga nie psikanie.
+pl_lfg-ud-test.conllu,16275,Nic nie robi cały dzień.,Nic robi cały nie dzień.
+pl_lfg-ud-test.conllu,16276,- Nic nie wolę.,- Nie nic wolę.
+pl_lfg-ud-test.conllu,16326,- Nie widział pan nikogo?,- Widział pan nikogo?
+pl_lfg-ud-test.conllu,16363,"Nigdy nie przestajemy o Nim mówić, aby Jego imię rozbrzmiewało aż po krańce świata, na wieki wieków.","Nie nigdy przestajemy o Nim mówić, aby Jego imię rozbrzmiewało aż po krańce świata, na wieki wieków."
+pl_lfg-ud-test.conllu,16365,"Nigdy też nie dopuściła, żeby pracownik socjalny mógł z Wandą porozmawiać.","Nie nigdy też dopuściła, żeby pracownik socjalny mógł z Wandą porozmawiać."
+pl_lfg-ud-test.conllu,16366,Nikomu nic się nie stało.,Nie nikomu nic się stało.
+pl_lfg-ud-test.conllu,16367,Nikt nie powinien wzrastać w takiej atmosferze.,Nie nikt powinien wzrastać w takiej atmosferze.
+pl_lfg-ud-test.conllu,16954,"“W domu nie zdarzyło się nic, co mogłoby mnie przestraszyć...”","“W domu zdarzyło nie się nic, co mogłoby mnie przestraszyć...”"
+pl_lfg-ud-test.conllu,17238,Żadna z nich nic nie mówiła.,Nie żadna z nich nic mówiła.
+pl_pdb-ud-train.conllu,18878,Nic nie widać.,Nie nic widać.
+pl_pdb-ud-train.conllu,18921,"Nic nie wynika z faktu dosłownego ożywiania tekstu, skoro papier jest jego ostatnim powiernikiem.","Nic wynika nie z faktu dosłownego ożywiania tekstu, skoro papier jest jego ostatnim powiernikiem."
+pl_pdb-ud-train.conllu,19027,A pan nigdy się z nimi nie zetknął?,Nie a pan nigdy się z nimi zetknął?
+pl_pdb-ud-train.conllu,19187,Nikogo nie naśladuje.,Nie nikogo naśladuje.
+pl_pdb-ud-train.conllu,19270,Nigdy nie budował fantastycznych hipotez.,Nigdy budował fantastycznych nie hipotez.
+pl_pdb-ud-train.conllu,19307,"Nikt nie domyśla się, co tkwi w środku.","Nikt domyśla nie się, co tkwi w środku."
+pl_pdb-ud-train.conllu,19309,Stanisław Mróz prawie nigdy nie rozstawał się z dudami.,Stanisław Mróz prawie nigdy rozstawał nie się z dudami.
+pl_pdb-ud-train.conllu,19313,"- Jakby kładli śnieg z dołu do góry, nic by się nie stało.","- Nie jakby kładli śnieg z dołu do góry, nic by się stało."
+pl_pdb-ud-train.conllu,19314,Zresztą nazwa ta nigdy nie funkcjonowała na terenach górskich.,Zresztą nazwa ta nigdy funkcjonowała nie na terenach górskich.
+pl_pdb-ud-train.conllu,19337,"Jej nikt nie podskoczy, nawet w Babilonie.","Nie jej nikt podskoczy, nawet w Babilonie."
+pl_pdb-ud-train.conllu,19368,Nie zrobiono nic.,Zrobiono nie nic.
+pl_pdb-ud-train.conllu,19515,Żadne nie wiedziało.,Nie żadne wiedziało.
+pl_pdb-ud-train.conllu,19588,Nikt nie bił?,Nie nikt bił?
+pl_pdb-ud-train.conllu,19594,Teraz nie mam nikogo innego na jego miejsce.,Teraz mam nikogo innego nie na jego miejsce.
+pl_pdb-ud-train.conllu,19685,"Niestety, nikt nie widział złodziei.","Niestety, nikt widział nie złodziei."
+pl_pdb-ud-train.conllu,19767,Nikogo nie odnaleziono.,Nie nikogo odnaleziono.
+pl_pdb-ud-train.conllu,19955,Janka nic nie odpowiada i zamyka drzwi.,Nie Janka nic odpowiada i zamyka drzwi.
+pl_pdb-ud-train.conllu,19978,- W niczym się nie orientuję.,- Nie w niczym się orientuję.
+pl_pdb-ud-train.conllu,20050,- Za nic nie poszłabym.,- Nie za nic poszłabym.
+pl_pdb-ud-train.conllu,20185,"W kłamstwie czy w prawdzie, nie znam nic lepszego niż życie.","Nie w kłamstwie czy w prawdzie, znam nic lepszego niż życie."
+pl_pdb-ud-train.conllu,20297,- Grzeczność nic nie kosztuje.,- Nie grzeczność nic kosztuje.
+pl_pdb-ud-train.conllu,20305,- Mnie już nic nie zdziwi.,- Nie mnie już nic zdziwi.
+pl_pdb-ud-train.conllu,20353,"Nikt mnie raczej nie bierze za jajcarza, z którym można sobie pożartować, prawda?","Nikt mnie raczej bierze nie za jajcarza, z którym można sobie pożartować, prawda?"
+pl_pdb-ud-train.conllu,20548,Nikt nie uwierzyłby w powodzenie...,Nikt uwierzyłby nie w powodzenie...
+pl_pdb-ud-train.conllu,20571,Nikt tam nie zagląda.,Nie nikt tam zagląda.
+pl_pdb-ud-train.conllu,20750,"Osobiście nigdy nie żałowałem, iż zostałem historykiem.","Nie osobiście nigdy żałowałem, iż zostałem historykiem."
+pl_pdb-ud-train.conllu,20779,- Nic nie zeznaję.,- Nie nic zeznaję.
+pl_pdb-ud-train.conllu,20790,Basia nie dostała dziś nic na targu.,Basia dostała dziś nic nie na targu.
+pl_pdb-ud-train.conllu,20913,"Nikt się nie lituje, nie pieści z przyjeżdżającymi na zarobek.","Nie nikt się lituje, nie pieści z przyjeżdżającymi na zarobek."
+pl_pdb-ud-train.conllu,21007,Nigdy nie wystąpił w reprezentacji Rumunii.,Nigdy wystąpił nie w reprezentacji Rumunii.
+pl_pdb-ud-train.conllu,21035,Nigdy się nie bał.,Nie nigdy się bał.
+pl_pdb-ud-train.conllu,21325,"Jej mąż nigdzie nie pracował, ale nie mieli materialnych kłopotów.","Nie jej mąż nigdzie pracował, ale nie mieli materialnych kłopotów."
+pl_pdb-ud-train.conllu,21335,Nikt o nic nie pytał.,Nie nikt o nic pytał.
+pl_pdb-ud-train.conllu,21445,Nikt go tu nie zapraszał!,Nie nikt go tu zapraszał!
+pl_pdb-ud-train.conllu,21473,Wtedy nikt nas nie zauważy.,Nie wtedy nikt nas zauważy.
+pl_pdb-ud-train.conllu,21560,"Nigdy jednak nie sprecyzował, jakie zmiany planuje w Rosji.","Nie nigdy jednak sprecyzował, jakie zmiany planuje w Rosji."
+pl_pdb-ud-train.conllu,21592,"Nie byłoby w tym nic nadzwyczajnego, gdyby nie fakt, że w Polsce zrobiła Glavani niesłychaną karierę, kończąc jako arystokratka i pani na legendarnej Sofiówce.","Byłoby nie w tym nic nadzwyczajnego, gdyby nie fakt, że w Polsce zrobiła Glavani niesłychaną karierę, kończąc jako arystokratka i pani na legendarnej Sofiówce."
+pl_pdb-ud-train.conllu,21621,Nikt się nie zgłasza.,Nie nikt się zgłasza.
+pl_pdb-ud-train.conllu,21818,To chyba w ogóle nie miało nic wspólnego z odwagą.,Nie to chyba w ogóle miało nic wspólnego z odwagą.
+pl_pdb-ud-train.conllu,21847,"- Pana nigdy dobudzić się nie można; skarży się pan, że przeszkadzamy panu rozmowami, a potem pretensje.","- Nie pana nigdy dobudzić się można; skarży się pan, że przeszkadzamy panu rozmowami, a potem pretensje."
+pl_pdb-ud-train.conllu,21864,"Nigdy nie ośmieliłbym się powiedzieć jej prosto w oczy, że jest chora.","Nigdy ośmieliłbym nie się powiedzieć jej prosto w oczy, że jest chora."
+pl_pdb-ud-train.conllu,22627,"Nikt nigdy nie podważał jego przywództwa, polecenia wodza traktowano jak rozkazy, od których nie ma odwołania.","Nikt nigdy podważał jego nie przywództwa, polecenia wodza traktowano jak rozkazy, od których nie ma odwołania."
+pl_pdb-ud-train.conllu,22810,"Nigdy nie zauważyłem, by padał na mnie jakiś cień, bym pozostawał w czyimś cieniu.","Nie nigdy zauważyłem, by padał na mnie jakiś cień, bym pozostawał w czyimś cieniu."
+pl_pdb-ud-train.conllu,23312,"O tym szefostwo nigdy się nie dowie, już on się o to postara.","Nie o tym szefostwo nigdy się dowie, już on się o to postara."
+pl_pdb-ud-train.conllu,23341,"Nie mówił nic, pozwalając biernie przenosić się, układać, okrywać.","Mówił nie nic, pozwalając biernie przenosić się, układać, okrywać."
+pl_pdb-ud-train.conllu,23673,Żaden z uczestników nie odszedł jednak w piątek bez nagrody - tuż po występie mógł sobie wybrać drobny upominek.,Żaden z uczestników odszedł jednak nie w piątek bez nagrody - tuż po występie mógł sobie wybrać drobny upominek.
+pl_pdb-ud-train.conllu,23849,"Nie zapominajmy nigdy o śmierci i o wieczności, - tak jak nam to doradza Pismo święte.","Zapominajmy nigdy nie o śmierci i o wieczności, - tak jak nam to doradza Pismo święte."
+pl_pdb-ud-train.conllu,23991,"W podejmowaniu ""motywów preegzystencji, metempsychozy, wizji, halucynacji, podwójnego wzroku, rozdwojenia osobowości, jak również w sztuce wywoływania najbardziej dreszczowych nastrojów nikt dotąd nie przewyższył"" romantyka amerykańskiego Edgara Poe.","W podejmowaniu ""motywów preegzystencji, metempsychozy, wizji, halucynacji, podwójnego wzroku, rozdwojenia osobowości, jak również w sztuce wywoływania najbardziej dreszczowych nastrojów nikt dotąd przewyższył"" nie romantyka amerykańskiego Edgara Poe."
+pl_pdb-ud-train.conllu,24035,"Nie oddającym czci żadnemu z istniejących bogów, ale i nie marnującym swej energii na udowadnianie, że tak naprawdę boga nie ma, zaś wszystkie religie to pic na wodę i fotomontaż.","Oddającym nie czci żadnemu z istniejących bogów, ale i nie marnującym swej energii na udowadnianie, że tak naprawdę boga nie ma, zaś wszystkie religie to pic na wodę i fotomontaż."
+pl_pdb-ud-train.conllu,24059,Jak mam porządek w szafie to nic nie znajdę (dlatego zawsze mam bałagan),Nie jak mam porządek w szafie to nic znajdę (dlatego zawsze mam bałagan)
+pl_pdb-ud-train.conllu,24581,Beata nigdy nie zobaczyła swojego wydrukowanego Aniołka.,Beata nigdy zobaczyła swojego wydrukowanego nie Aniołka.
+pl_pdb-ud-train.conllu,24750,Nikt nic nie wie.,Nie nikt nic wie.
+pl_pdb-ud-train.conllu,25006,"Projekt uchwały nie ma nic wspólnego z opracowaniem przyszłościowego, spójnego systemu cen, kierowanego przez mechanizmy ekonomiczne.","Nie projekt uchwały ma nic wspólnego z opracowaniem przyszłościowego, spójnego systemu cen, kierowanego przez mechanizmy ekonomiczne."
+pl_pdb-ud-train.conllu,25052,Ale za to w domu nigdy nie pracował: był to czas przeznaczony dla rodziny i na wypoczynek.,Ale za to w domu nigdy pracował: był to nie czas przeznaczony dla rodziny i na wypoczynek.
+pl_pdb-ud-train.conllu,25143,"Pan nic nie widzi, nic nie wie.","Nie pan nic widzi, nic nie wie."
+pl_pdb-ud-train.conllu,25235,Obecny minister finansów oczywiście nic nie robił w tej sprawie.,Obecny minister finansów oczywiście nic robił nie w tej sprawie.
+pl_pdb-ud-train.conllu,25378,"– Do dzisiaj, przez prawie półtora roku, nie występowaliśmy o nic.","– Nie do dzisiaj, przez prawie półtora roku, występowaliśmy o nic."
+pl_pdb-ud-train.conllu,25387,"Kiedy rysuje, odlewa wielkie postaci w brązie i tworzy delikatne maski z żywicy, nigdy nie zatrzymuje się na jednym egzemplarzu.","Kiedy rysuje, odlewa wielkie postaci w brązie i tworzy delikatne maski z żywicy, nigdy zatrzymuje nie się na jednym egzemplarzu."
+pl_pdb-ud-train.conllu,25866,"Nigdy nie przypuszczał, że jest aż do tego stopnia nędzny i słaby.","Nie nigdy przypuszczał, że jest aż do tego stopnia nędzny i słaby."
+pl_pdb-ud-train.conllu,25916,"Otóż Clintonowi nigdy nie zarzucono, że ma brata przyrodniego, którego niepodobna zaliczyć do budzących szacunek obywateli.","Nie otóż Clintonowi nigdy zarzucono, że ma brata przyrodniego, którego niepodobna zaliczyć do budzących szacunek obywateli."
+pl_pdb-ud-train.conllu,26336,Nic tak nie integruje jak wzajemne zabiegi kosmetyczne.,Nic tak integruje jak wzajemne nie zabiegi kosmetyczne.
+pl_pdb-ud-train.conllu,26558,"Żaden z nich nie interesuje jednak badaczy tak, jak jeden z popularniejszych składników szmaragdu - tlen.","Żaden z nich interesuje jednak nie badaczy tak, jak jeden z popularniejszych składników szmaragdu - tlen."
+pl_pdb-ud-train.conllu,26621,Nie stanie się nam nic złego.,Stanie nie się nam nic złego.
+pl_pdb-ud-train.conllu,26796,"Nie znam żadnego, ukazują się skądś i znikają dokądś.","Znam nie żadnego, ukazują się skądś i znikają dokądś."
+pl_pdb-ud-train.conllu,27165,Tak nieprawdopodobnego przebiegu finału piłkarskich mistrzostw Europy nie spodziewał się raczej nikt.,Tak nieprawdopodobnego przebiegu finału piłkarskich mistrzostw Europy spodziewał nie się raczej nikt.
+pl_pdb-ud-train.conllu,27361,"Dlaczego nikt nie przypomni Wałęsie, że 5 lat temu, kiedy kontrkandydatem był S. Tymiński, wybrano jego - Wałęsę - jako tzw. mniejsze zło.","Nie dlaczego nikt przypomni Wałęsie, że 5 lat temu, kiedy kontrkandydatem był S. Tymiński, wybrano jego - Wałęsę - jako tzw. mniejsze zło."
+pl_pdb-ud-train.conllu,27761,- Nic nie muszę.,- Nie nic muszę.
+pl_pdb-ud-train.conllu,28140,"Oskarżony nie ma w całej Francji nikogo z rodziny, jest sam.","Nie oskarżony ma w całej Francji nikogo z rodziny, jest sam."
+pl_pdb-ud-train.conllu,28641,"Nic nie powstaje od nowa, wszystko natomiast wynika z łańcucha powiązań wszerz i w głąb.","Nic powstaje nie od nowa, wszystko natomiast wynika z łańcucha powiązań wszerz i w głąb."
+pl_pdb-ud-train.conllu,28689,"Nikt nie powinien mieć za złe autorowi, że mówi, co myśli.","Nie nikt powinien mieć za złe autorowi, że mówi, co myśli."
+pl_pdb-ud-train.conllu,28767,Nikomu nic się nie stało.,Nie nikomu nic się stało.
+pl_pdb-ud-train.conllu,28854,Tacy obserwatorzy na pewno nie wnoszą nic do naszej pracy pełnej poświęcenia.,Tacy obserwatorzy na pewno wnoszą nic nie do naszej pracy pełnej poświęcenia.
+pl_pdb-ud-train.conllu,29062,"Gdyby wiedział, nigdy, przenigdy by się to nie zdarzyło, bezwzględnie przyrzeka poprawę.","Nie gdyby wiedział, nigdy, przenigdy by się to zdarzyło, bezwzględnie przyrzeka poprawę."
+pl_pdb-ud-train.conllu,29064,Jednak za pomocą ciała eterycznego nigdy nie uda Ci się całkowicie przenieść poprzez przestrzeń.,Jednak za pomocą ciała eterycznego nigdy uda nie Ci się całkowicie przenieść poprzez przestrzeń.
+pl_pdb-ud-train.conllu,29138,"I nigdzie nie natrafiłem na ślad, że Stroop w rozmowach ze mną kłamał czy zbyt podbarwiał.","I nigdzie natrafiłem nie na ślad, że Stroop w rozmowach ze mną kłamał czy zbyt podbarwiał."
+pl_pdb-ud-train.conllu,29324,"Po drugie: nie mam nic przeciwko informowaniu o torturach stosowanych przez UPA, pod warunkiem, że ktoś to przyzwoicie opracuje i poda z zachowaniem neutralnego punktu widzenia.","Po drugie: mam nic nie przeciwko informowaniu o torturach stosowanych przez UPA, pod warunkiem, że ktoś to przyzwoicie opracuje i poda z zachowaniem neutralnego punktu widzenia."
+pl_pdb-ud-train.conllu,29596,"Saddam nie ufał nikomu, jak każdy dyktator.","Saddam ufał nikomu, jak każdy nie dyktator."
+pl_pdb-ud-train.conllu,29681,"Do wieczora nic się szczególnego nie wydarzyło, oprowadzono je jedynie po Sanktuarium, dokładnie opisując przebieg wszystkich ceremonii i panujące tu zwyczaje.","Nie do wieczora nic się szczególnego wydarzyło, oprowadzono je jedynie po Sanktuarium, dokładnie opisując przebieg wszystkich ceremonii i panujące tu zwyczaje."
+pl_pdb-ud-train.conllu,29844,"Nic nie drgnęło w twarzy młodego przystojnego barana, nie takich tu widział, co go obchodzi, że ten nie całkiem tu pasujący facet ma oczy błędne, jakby nie wypił jednego koniaku, brandy, szanowny panie, brandy, ohydna wóda, mówią koniak, ha, tylko conajmniej trzy duże.","Nic drgnęło nie w twarzy młodego przystojnego barana, nie takich tu widział, co go obchodzi, że ten nie całkiem tu pasujący facet ma oczy błędne, jakby nie wypił jednego koniaku, brandy, szanowny panie, brandy, ohydna wóda, mówią koniak, ha, tylko conajmniej trzy duże."
+pl_pdb-ud-train.conllu,29966,Nikt więcej się nie zgłasza.,Nie nikt więcej się zgłasza.
+pl_pdb-ud-train.conllu,30221,Na szczęście nikomu nic się nie stało.,Nie na szczęście nikomu nic się stało.
+pl_pdb-ud-train.conllu,30318,"Dziś już nikt nie mówi, że można chrystianizować mieczem.","Nie dziś już nikt mówi, że można chrystianizować mieczem."
+pl_pdb-ud-train.conllu,30414,"Nic tak nie wychowuje rozwydrzonego małego potwora, nie cywilizuje go, nie wprowadza w świat wyższych wartości jak Porządek i Punktualność.","Nic tak wychowuje rozwydrzonego małego nie potwora, nie cywilizuje go, nie wprowadza w świat wyższych wartości jak Porządek i Punktualność."
+pl_pdb-ud-train.conllu,30535,"Jak, przez kogo i kiedy zostało to ustalone, nikt nie umiał powiedzieć, niemniej panowała co do tego absolutna pewność.","Nie jak, przez kogo i kiedy zostało to ustalone, nikt umiał powiedzieć, niemniej panowała co do tego absolutna pewność."
+pl_pdb-ud-train.conllu,30665,"Nikomu wówczas nie przeszkadzało, jeśli za kierownicą siedział facet z nakrytą głową.","Nie nikomu wówczas przeszkadzało, jeśli za kierownicą siedział facet z nakrytą głową."
+pl_pdb-ud-train.conllu,30708,"Nie byłoby w tym nic złego (w końcu wszystko jest dla ludzi, a ksiądz to też mężczyzna) gdyby nie to, że ksiądz to jednak ksiądz i komu jak komu, ale jemu właśnie nie bardzo wypada, tak przy ludziach.","Byłoby nie w tym nic złego (w końcu wszystko jest dla ludzi, a ksiądz to też mężczyzna) gdyby nie to, że ksiądz to jednak ksiądz i komu jak komu, ale jemu właśnie nie bardzo wypada, tak przy ludziach."
+pl_pdb-ud-train.conllu,30734,Czemu ryba nic nie gada?,Nie czemu ryba nic gada?
+pl_pdb-ud-train.conllu,30886,"Amatorowi bicykla nic się na szczęście nie stało, ale poszkodowany został odwieziony do szpitala przez pogotowie, a straż pożarna szybko uwinęła się przy likwidacji skutków kolizji.","Nie amatorowi bicykla nic się na szczęście stało, ale poszkodowany został odwieziony do szpitala przez pogotowie, a straż pożarna szybko uwinęła się przy likwidacji skutków kolizji."
+pl_pdb-ud-train.conllu,30930,"I nie byłoby w tym nic nadzwyczajnego, gdyby nie to, że radiomaryjna gazeta z okazji nowego AD 2009 nie życzy niczego swoim czytelnikom, ale chwali się tym, kto i czego pożyczył jej.","I byłoby nie w tym nic nadzwyczajnego, gdyby nie to, że radiomaryjna gazeta z okazji nowego AD 2009 nie życzy niczego swoim czytelnikom, ale chwali się tym, kto i czego pożyczył jej."
+pl_pdb-ud-train.conllu,31280,"Dalsze oględziny prasy nie wniosły już nic nowego, tyle tylko, że dane o liczbie ofiar i liczbie poszkodowanych odbiegały od siebie w poszczególnych dziennikach, czego nie omieszkał odnotować w tabeli.","Nie dalsze oględziny prasy wniosły już nic nowego, tyle tylko, że dane o liczbie ofiar i liczbie poszkodowanych odbiegały od siebie w poszczególnych dziennikach, czego nie omieszkał odnotować w tabeli."
+pl_pdb-ud-train.conllu,31396,"Czego jak czego, ale dystansu i wyczucia stylu nigdy mu nie brakowało.","Nie czego jak czego, ale dystansu i wyczucia stylu nigdy mu brakowało."
+pl_pdb-ud-train.conllu,32057,"Nigdy nie dałam jej odczuć, że nie jest różowo.","Nie nigdy dałam jej odczuć, że nie jest różowo."
+pl_pdb-ud-train.conllu,32281,"Wielu mieszkańców regionu – zwłaszcza młodych – nigdy nie było w Europie Zachodniej, zaś liberalizacja systemu wizowego bez wątpienia stworzy wiele możliwości kontaktów i wymian.","Nie wielu mieszkańców regionu – zwłaszcza młodych – nigdy było w Europie Zachodniej, zaś liberalizacja systemu wizowego bez wątpienia stworzy wiele możliwości kontaktów i wymian."
+pl_pdb-ud-train.conllu,32282,Nigdy nie słyszałam o tym człowieku.,Nigdy słyszałam nie o tym człowieku.
+pl_pdb-ud-train.conllu,32376,Nigdy nie dotykać końcówki kolca urządzenia dostępu do fiolki.,Nigdy dotykać nie końcówki kolca urządzenia dostępu do fiolki.
+pl_pdb-ud-train.conllu,32442,"Od teraz, nic się nie dzieje bez mojej zgody.","Od teraz, nic się dzieje nie bez mojej zgody."
+pl_pdb-ud-train.conllu,32624,Żadne nie wyraża... szacunku.,Żadne wyraża... nie szacunku.
+pl_pdb-ud-train.conllu,32728,"Cóż, nigdy nie rozmawiałem z nią, ale może jej partner tak.","Cóż, nigdy rozmawiałem nie z nią, ale może jej partner tak."
+pl_pdb-ud-train.conllu,32755,Nikt nigdy nie wrócił z jądra ciemności...,Nikt nigdy wrócił nie z jądra ciemności...
+pl_pdb-ud-train.conllu,32768,"Jeśli tak postępujesz, nigdy nie dowiemy się, dlaczego tu jesteśmy.","Jeśli tak postępujesz, nigdy dowiemy nie się, dlaczego tu jesteśmy."
+pl_pdb-ud-train.conllu,33262,Nigdy nie korzystamy telefonu domowego do tych spraw.,Nigdy korzystamy nie telefonu domowego do tych spraw.
+pl_pdb-ud-train.conllu,33316,W ciągu ostatnich 24 godzin nie jadłem nic poza hot dogiem.,Nie w ciągu ostatnich 24 godzin jadłem nic poza hot dogiem.
+pl_pdb-ud-train.conllu,33355,Nic wcześniej nie słyszałem o imprezie Berke.,Nic wcześniej słyszałem nie o imprezie Berke.
+pl_pdb-ud-train.conllu,33450,Żaden człowiek nie jest do niczego dopóki ma przyjaciela.,Nie żaden człowiek jest do niczego dopóki ma przyjaciela.
+pl_pdb-ud-train.conllu,33471,Tego przejścia nigdy nie używano - od wieków!,Tego przejścia nigdy używano - nie od wieków!
+pl_pdb-ud-train.conllu,33495,"Nikt się nie dowie, co wydarzyło się tamtej nocy.","Nie nikt się dowie, co wydarzyło się tamtej nocy."
+pl_pdb-ud-train.conllu,33515,Nic nie zrobiłem na tej budowie.,Nic zrobiłem nie na tej budowie.
+pl_pdb-ud-train.conllu,33952,"""Ten brzydki Tom nas nigdy nie rozdzieli.","Nie ""Ten brzydki Tom nas nigdy rozdzieli."
+pl_pdb-ud-train.conllu,34023,"Ja bym nigdy nie umówiła się z kimś, kto tak mówi.","Ja bym nigdy umówiła nie się z kimś, kto tak mówi."
+pl_pdb-ud-train.conllu,34191,"Nikt nie wiwatuje, gdy rozwiążesz równania kwantowe Fuego-Falmana..","Nie nikt wiwatuje, gdy rozwiążesz równania kwantowe Fuego-Falmana.."
+pl_pdb-ud-train.conllu,34262,Frauberta nigdy by na to nie pozwoliła!,Nie Frauberta nigdy by na to pozwoliła!
+pl_pdb-ud-train.conllu,34289,Nikogo nie obchodzi jakaś świnia do wynajęcia.,Nikogo obchodzi jakaś nie świnia do wynajęcia.
+pl_pdb-ud-train.conllu,34949,Nigdy nie straciłem z oczu mojego brata.,Nigdy straciłem nie z oczu mojego brata.
+pl_pdb-ud-dev.conllu,35170,Nie wytropiła nigdzie wroga na oko.,Wytropiła nigdzie nie wroga na oko.
+pl_pdb-ud-dev.conllu,35180,- Nie zauważyłem nic takiego.,- Zauważyłem nie nic takiego.
+pl_pdb-ud-dev.conllu,35258,Nikt mu nie przeszkadzał.,Nie nikt mu przeszkadzał.
+pl_pdb-ud-dev.conllu,35304,"W pięciu sklepach nic nie znaleziono, przeszukiwania pozostałych trwają.","Nie w pięciu sklepach nic znaleziono, przeszukiwania pozostałych trwają."
+pl_pdb-ud-dev.conllu,35381,Nigdy by mężowi coś takiego nie przyszło do głowy!,Nigdy by mężowi coś takiego przyszło nie do głowy!
+pl_pdb-ud-dev.conllu,35401,Nic nie dopowiedziała.,Nie nic dopowiedziała.
+pl_pdb-ud-dev.conllu,35424,Ja nic o tym nie wiem.,Nie ja nic o tym wiem.
+pl_pdb-ud-dev.conllu,35675,Sam proces projektowania nie różni się w niczym od tego jak to robimy w kraju.,Sam proces projektowania różni nie się w niczym od tego jak to robimy w kraju.
+pl_pdb-ud-dev.conllu,35680,Żaden z jej członków nie zasługiwał na specjalne względy.,Żaden z jej członków zasługiwał nie na specjalne względy.
+pl_pdb-ud-dev.conllu,36302,"Jeśli działania osłonowe (zwrot akcyzy w określonych przypadkach) rząd uznaje za operację skomplikowaną, nie pozostaje nic innego, jak nasilić walkę z oszustami i przestępcami.","Nie jeśli działania osłonowe (zwrot akcyzy w określonych przypadkach) rząd uznaje za operację skomplikowaną, pozostaje nic innego, jak nasilić walkę z oszustami i przestępcami."
+pl_pdb-ud-dev.conllu,36381,Polskich komunistów nie łączyły nigdy żadne specjalne więzy z przywódcami ludowych Chin.,Polskich komunistów łączyły nigdy żadne specjalne nie więzy z przywódcami ludowych Chin.
+pl_pdb-ud-dev.conllu,36833,"Nigdy bym nie wziął twojej broni, stary.","Nigdy bym wziął twojej nie broni, stary."
+pl_pdb-ud-dev.conllu,36920,Nigdy nie wierz sprzedawcom samochodów i politykom.,Nigdy wierz nie sprzedawcom samochodów i politykom.
+pl_pdb-ud-dev.conllu,36934,"Kiedy nic ci nie jest, ale i tak cię boli.","Nie kiedy nic ci jest, ale i tak cię boli."
+pl_pdb-ud-dev.conllu,36949,Czy Tobie się tam nigdy nie nudzi?,Nie czy Tobie się tam nigdy nudzi?
+pl_pdb-ud-dev.conllu,36994,Nie widzę jednak żadnego z tych proponowanych środków w programie pracy.,Widzę nie jednak żadnego z tych proponowanych środków w programie pracy.
+pl_pdb-ud-dev.conllu,37060,"Nikt z nas nie zabił pana Truchło, czy kucharki.","Nikt z nas zabił nie pana Truchło, czy kucharki."
+pl_pdb-ud-dev.conllu,37096,"Nie powiedziała mu nic, kiedy poszedł do szkoły i zgłosił się na miejsce Erniego Holma.","Powiedziała nie mu nic, kiedy poszedł do szkoły i zgłosił się na miejsce Erniego Holma."
+pl_pdb-ud-test.conllu,37389,"Nigdy nie przestajemy o Nim mówić, aby Jego imię rozbrzmiewało aż po krańce świata, na wieki wieków.","Nie nigdy przestajemy o Nim mówić, aby Jego imię rozbrzmiewało aż po krańce świata, na wieki wieków."
+pl_pdb-ud-test.conllu,37533,Nic nie robi cały dzień.,Nic robi cały nie dzień.
+pl_pdb-ud-test.conllu,37534,Ja nic nie robię?,Nie ja nic robię?
+pl_pdb-ud-test.conllu,37585,Nic nie pomaga psikanie.,Nic pomaga nie psikanie.
+pl_pdb-ud-test.conllu,37707,"Dlatego nigdy się ich nie kąpie, bo mogą się przeziębić i zginąć.","Nie dlatego nigdy się ich kąpie, bo mogą się przeziębić i zginąć."
+pl_pdb-ud-test.conllu,38132,W środku nie było nic.,Nie w środku było nic.
+pl_pdb-ud-test.conllu,38161,"Na ich temat nic również nie powiedzieli płatni informatorzy, do których w tej sprawie zwrócili się policjanci prowadzący dochodzenie.","Na ich temat nic również powiedzieli płatni nie informatorzy, do których w tej sprawie zwrócili się policjanci prowadzący dochodzenie."
+pl_pdb-ud-test.conllu,38239,Żaden z nich do późnego wieczora nie uzyskał potwierdzenia doniesień Echa Moskwy.,Żaden z nich do późnego wieczora uzyskał nie potwierdzenia doniesień Echa Moskwy.
+pl_pdb-ud-test.conllu,38777,I nikt nie pamięta kiedy.,Nie i nikt pamięta kiedy.
+pl_pdb-ud-test.conllu,38825,"Przy możliwościach, jakie niesie współczesna medycyna, nikt nie powinien ślepnąć z powodu cukrzycy.","Nie przy możliwościach, jakie niesie współczesna medycyna, nikt powinien ślepnąć z powodu cukrzycy."
+pl_pdb-ud-test.conllu,39080,"Nigdy nie uwierzysz, co mój ukochany mąż ma zamiar zrobić.","Nie nigdy uwierzysz, co mój ukochany mąż ma zamiar zrobić."
+pl_pdb-ud-test.conllu,39135,Już dziś nie wiemy właściwie nic o Rewolucji i czasach ją poprzedzających.,Już dziś wiemy właściwie nic nie o Rewolucji i czasach ją poprzedzających.
+pl_pdb-ud-test.conllu,39179,Nawet jeśli nic z tego nie wynika.,Nie nawet jeśli nic z tego wynika.
+pl_pdb-ud-test.conllu,39200,Głośna muzyka i bycie niemiłym niczego nie rozwiąże.,Nie głośna muzyka i bycie niemiłym niczego rozwiąże.
+pl_pdb-ud-test.conllu,39302,Przynajmniej nikt nie próbował mnie ostatnio powiesić.,Nie przynajmniej nikt próbował mnie ostatnio powiesić.

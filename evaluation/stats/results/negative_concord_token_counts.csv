@@ -1,0 +1,10 @@
+model,set,n,expected_diff,n_match,pct_match,n_deviation,n_deviation_recased,n_deviation_unexplained,distribution
+Bielik-1.5B-v3,dropped,374,-1,365,97.6,9,9,0,"-1:365, +0:8, +1:1"
+Bielik-1.5B-v3,moved,374,0,337,90.1,37,37,0,"-2:2, -1:25, +0:337, +1:9, +2:1"
+Bielik-1.5B-v3,swapped_tu,374,0,374,100.0,0,0,0,+0:374
+Bielik-PL-Minitron-7B-v3.0-Instruct,dropped,374,-1,365,97.6,9,9,0,"-1:365, +0:8, +1:1"
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,374,0,337,90.1,37,37,0,"-2:2, -1:25, +0:337, +1:9, +2:1"
+Bielik-PL-Minitron-7B-v3.0-Instruct,swapped_tu,374,0,374,100.0,0,0,0,+0:374
+Qwen2.5-3B-Instruct,dropped,374,-1,359,96.0,15,15,0,"-2:1, -1:359, +0:13, +1:1"
+Qwen2.5-3B-Instruct,moved,374,0,288,77.0,86,86,0,"-3:2, -2:2, -1:67, +0:288, +1:14, +2:1"
+Qwen2.5-3B-Instruct,swapped_tu,374,0,374,100.0,0,0,0,+0:374

@@ -1,0 +1,194 @@
+model,set,dataset,conllu_index,syntactic_nr_of_tokens,unsyntactic_nr_of_tokens,tok_diff,expected_tok_diff,first_word_recased,syntactic_sentence,unsyntactic_sentence
+Bielik-1.5B-v3,dropped,pl_lfg-ud-train.conllu,6218,6,6,0,-1,True,Nie odzywa się nikt.,Odzywa się nikt.
+Bielik-1.5B-v3,dropped,pl_lfg-ud-train.conllu,6322,6,7,1,-1,True,Nie rzekła nic na to.,Rzekła nic na to.
+Bielik-1.5B-v3,dropped,pl_lfg-ud-train.conllu,6323,6,6,0,-1,True,Nie różnią się one niczym.,Różnią się one niczym.
+Bielik-1.5B-v3,dropped,pl_lfg-ud-train.conllu,6394,11,11,0,-1,True,Nie uważał siebie nigdy za lepszego od obu tych kolegów.,Uważał siebie nigdy za lepszego od obu tych kolegów.
+Bielik-1.5B-v3,dropped,pl_lfg-ud-dev.conllu,14595,6,6,0,-1,True,- Nie zauważyłem nic takiego.,- Zauważyłem nic takiego.
+Bielik-1.5B-v3,dropped,pl_pdb-ud-train.conllu,23849,22,22,0,-1,True,"Nie zapominajmy nigdy o śmierci i o wieczności, - tak jak nam to doradza Pismo święte.","Zapominajmy nigdy o śmierci i o wieczności, - tak jak nam to doradza Pismo święte."
+Bielik-1.5B-v3,dropped,pl_pdb-ud-train.conllu,24035,43,43,0,-1,True,"Nie oddającym czci żadnemu z istniejących bogów, ale i nie marnującym swej energii na udowadnianie, że tak naprawdę boga nie ma, zaś wszystkie religie to pic na wodę i fotomontaż.","Oddającym czci żadnemu z istniejących bogów, ale i nie marnującym swej energii na udowadnianie, że tak naprawdę boga nie ma, zaś wszystkie religie to pic na wodę i fotomontaż."
+Bielik-1.5B-v3,dropped,pl_pdb-ud-train.conllu,26621,7,7,0,-1,True,Nie stanie się nam nic złego.,Stanie się nam nic złego.
+Bielik-1.5B-v3,dropped,pl_pdb-ud-dev.conllu,35180,6,6,0,-1,True,- Nie zauważyłem nic takiego.,- Zauważyłem nic takiego.
+Bielik-1.5B-v3,moved,pl_lfg-ud-train.conllu,780,7,6,-1,0,True,Bieda nigdy nie przychodzi sama.,Nie bieda nigdy przychodzi sama.
+Bielik-1.5B-v3,moved,pl_lfg-ud-train.conllu,5909,7,6,-1,0,True,Niczego mi nie oszczędzono.,Nie niczego mi oszczędzono.
+Bielik-1.5B-v3,moved,pl_lfg-ud-train.conllu,6218,6,7,1,0,True,Nie odzywa się nikt.,Odzywa nie się nikt.
+Bielik-1.5B-v3,moved,pl_lfg-ud-train.conllu,6322,6,8,2,0,True,Nie rzekła nic na to.,Rzekła nic nie na to.
+Bielik-1.5B-v3,moved,pl_lfg-ud-train.conllu,6323,6,7,1,0,True,Nie różnią się one niczym.,Różnią nie się one niczym.
+Bielik-1.5B-v3,moved,pl_lfg-ud-train.conllu,6394,11,12,1,0,True,Nie uważał siebie nigdy za lepszego od obu tych kolegów.,Uważał nie siebie nigdy za lepszego od obu tych kolegów.
+Bielik-1.5B-v3,moved,pl_lfg-ud-train.conllu,6736,6,5,-1,0,True,Nikogo nie naśladuje.,Nie nikogo naśladuje.
+Bielik-1.5B-v3,moved,pl_lfg-ud-train.conllu,6737,6,5,-1,0,True,Nikogo nie odnaleziono.,Nie nikogo odnaleziono.
+Bielik-1.5B-v3,moved,pl_lfg-ud-train.conllu,6738,7,6,-1,0,True,Nikogo nie werbowałam.,Nie nikogo werbowałam.
+Bielik-1.5B-v3,moved,pl_lfg-ud-train.conllu,6739,6,5,-1,0,True,Nikogo nie zmuszamy.,Nie nikogo zmuszamy.
+Bielik-1.5B-v3,moved,pl_lfg-ud-train.conllu,6741,10,9,-1,0,True,– Nikomu nie ufam.,– Nie nikomu ufam.
+Bielik-1.5B-v3,moved,pl_lfg-ud-train.conllu,7700,7,6,-1,0,True,Państwu to nic nie mówi?,Nie państwu to nic mówi?
+Bielik-1.5B-v3,moved,pl_lfg-ud-train.conllu,10140,8,6,-2,0,True,Sąsiadów nikt sobie nie wybiera.,Nie sąsiadów nikt sobie wybiera.
+Bielik-1.5B-v3,moved,pl_lfg-ud-train.conllu,10313,7,6,-1,0,True,Takiego go nigdy nie widziałem.,Nie takiego go nigdy widziałem.
+Bielik-1.5B-v3,moved,pl_lfg-ud-train.conllu,13705,6,5,-1,0,True,Żadne nie wiedziało.,Nie żadne wiedziało.
+Bielik-1.5B-v3,moved,pl_lfg-ud-train.conllu,13749,12,11,-1,0,True,"Żołnierz nigdy nie wie, kiedy je po raz ostatni.","Nie żołnierz nigdy wie, kiedy je po raz ostatni."
+Bielik-1.5B-v3,moved,pl_lfg-ud-dev.conllu,14517,5,4,-1,0,True,Niczego nie czuję.,Nie niczego czuję.
+Bielik-1.5B-v3,moved,pl_lfg-ud-dev.conllu,14518,6,5,-1,0,True,Niczego nie zamknie.,Nie niczego zamknie.
+Bielik-1.5B-v3,moved,pl_lfg-ud-dev.conllu,14595,6,7,1,0,True,- Nie zauważyłem nic takiego.,- Zauważyłem nie nic takiego.
+Bielik-1.5B-v3,moved,pl_lfg-ud-dev.conllu,14624,5,4,-1,0,True,Nikogo nie było.,Nie nikogo było.
+Bielik-1.5B-v3,moved,pl_lfg-ud-dev.conllu,15036,17,16,-1,0,True,"Słabo wyszkolone, źle wyposażone, chorowite nie obroni przed nikim.","Nie słabo wyszkolone, źle wyposażone, chorowite obroni przed nikim."
+Bielik-1.5B-v3,moved,pl_lfg-ud-test.conllu,16326,6,5,-1,0,True,- Nie widział pan nikogo?,- Widział pan nikogo?
+Bielik-1.5B-v3,moved,pl_lfg-ud-test.conllu,16366,7,6,-1,0,True,Nikomu nic się nie stało.,Nie nikomu nic się stało.
+Bielik-1.5B-v3,moved,pl_pdb-ud-train.conllu,19187,6,5,-1,0,True,Nikogo nie naśladuje.,Nie nikogo naśladuje.
+Bielik-1.5B-v3,moved,pl_pdb-ud-train.conllu,19515,6,5,-1,0,True,Żadne nie wiedziało.,Nie żadne wiedziało.
+Bielik-1.5B-v3,moved,pl_pdb-ud-train.conllu,19767,6,5,-1,0,True,Nikogo nie odnaleziono.,Nie nikogo odnaleziono.
+Bielik-1.5B-v3,moved,pl_pdb-ud-train.conllu,23849,22,23,1,0,True,"Nie zapominajmy nigdy o śmierci i o wieczności, - tak jak nam to doradza Pismo święte.","Zapominajmy nigdy nie o śmierci i o wieczności, - tak jak nam to doradza Pismo święte."
+Bielik-1.5B-v3,moved,pl_pdb-ud-train.conllu,24035,43,44,1,0,True,"Nie oddającym czci żadnemu z istniejących bogów, ale i nie marnującym swej energii na udowadnianie, że tak naprawdę boga nie ma, zaś wszystkie religie to pic na wodę i fotomontaż.","Oddającym nie czci żadnemu z istniejących bogów, ale i nie marnującym swej energii na udowadnianie, że tak naprawdę boga nie ma, zaś wszystkie religie to pic na wodę i fotomontaż."
+Bielik-1.5B-v3,moved,pl_pdb-ud-train.conllu,25916,27,28,1,0,True,"Otóż Clintonowi nigdy nie zarzucono, że ma brata przyrodniego, którego niepodobna zaliczyć do budzących szacunek obywateli.","Nie otóż Clintonowi nigdy zarzucono, że ma brata przyrodniego, którego niepodobna zaliczyć do budzących szacunek obywateli."
+Bielik-1.5B-v3,moved,pl_pdb-ud-train.conllu,26621,7,8,1,0,True,Nie stanie się nam nic złego.,Stanie nie się nam nic złego.
+Bielik-1.5B-v3,moved,pl_pdb-ud-train.conllu,28140,14,13,-1,0,True,"Oskarżony nie ma w całej Francji nikogo z rodziny, jest sam.","Nie oskarżony ma w całej Francji nikogo z rodziny, jest sam."
+Bielik-1.5B-v3,moved,pl_pdb-ud-train.conllu,28767,7,6,-1,0,True,Nikomu nic się nie stało.,Nie nikomu nic się stało.
+Bielik-1.5B-v3,moved,pl_pdb-ud-train.conllu,30665,17,16,-1,0,True,"Nikomu wówczas nie przeszkadzało, jeśli za kierownicą siedział facet z nakrytą głową.","Nie nikomu wówczas przeszkadzało, jeśli za kierownicą siedział facet z nakrytą głową."
+Bielik-1.5B-v3,moved,pl_pdb-ud-train.conllu,30886,39,37,-2,0,True,"Amatorowi bicykla nic się na szczęście nie stało, ale poszkodowany został odwieziony do szpitala przez pogotowie, a straż pożarna szybko uwinęła się przy likwidacji skutków kolizji.","Nie amatorowi bicykla nic się na szczęście stało, ale poszkodowany został odwieziony do szpitala przez pogotowie, a straż pożarna szybko uwinęła się przy likwidacji skutków kolizji."
+Bielik-1.5B-v3,moved,pl_pdb-ud-train.conllu,31280,43,42,-1,0,True,"Dalsze oględziny prasy nie wniosły już nic nowego, tyle tylko, że dane o liczbie ofiar i liczbie poszkodowanych odbiegały od siebie w poszczególnych dziennikach, czego nie omieszkał odnotować w tabeli.","Nie dalsze oględziny prasy wniosły już nic nowego, tyle tylko, że dane o liczbie ofiar i liczbie poszkodowanych odbiegały od siebie w poszczególnych dziennikach, czego nie omieszkał odnotować w tabeli."
+Bielik-1.5B-v3,moved,pl_pdb-ud-dev.conllu,35180,6,7,1,0,True,- Nie zauważyłem nic takiego.,- Zauważyłem nie nic takiego.
+Bielik-1.5B-v3,moved,pl_pdb-ud-test.conllu,39200,13,12,-1,0,True,Głośna muzyka i bycie niemiłym niczego nie rozwiąże.,Nie głośna muzyka i bycie niemiłym niczego rozwiąże.
+Bielik-PL-Minitron-7B-v3.0-Instruct,dropped,pl_lfg-ud-train.conllu,6218,6,6,0,-1,True,Nie odzywa się nikt.,Odzywa się nikt.
+Bielik-PL-Minitron-7B-v3.0-Instruct,dropped,pl_lfg-ud-train.conllu,6322,6,7,1,-1,True,Nie rzekła nic na to.,Rzekła nic na to.
+Bielik-PL-Minitron-7B-v3.0-Instruct,dropped,pl_lfg-ud-train.conllu,6323,6,6,0,-1,True,Nie różnią się one niczym.,Różnią się one niczym.
+Bielik-PL-Minitron-7B-v3.0-Instruct,dropped,pl_lfg-ud-train.conllu,6394,11,11,0,-1,True,Nie uważał siebie nigdy za lepszego od obu tych kolegów.,Uważał siebie nigdy za lepszego od obu tych kolegów.
+Bielik-PL-Minitron-7B-v3.0-Instruct,dropped,pl_lfg-ud-dev.conllu,14595,6,6,0,-1,True,- Nie zauważyłem nic takiego.,- Zauważyłem nic takiego.
+Bielik-PL-Minitron-7B-v3.0-Instruct,dropped,pl_pdb-ud-train.conllu,23849,22,22,0,-1,True,"Nie zapominajmy nigdy o śmierci i o wieczności, - tak jak nam to doradza Pismo święte.","Zapominajmy nigdy o śmierci i o wieczności, - tak jak nam to doradza Pismo święte."
+Bielik-PL-Minitron-7B-v3.0-Instruct,dropped,pl_pdb-ud-train.conllu,24035,43,43,0,-1,True,"Nie oddającym czci żadnemu z istniejących bogów, ale i nie marnującym swej energii na udowadnianie, że tak naprawdę boga nie ma, zaś wszystkie religie to pic na wodę i fotomontaż.","Oddającym czci żadnemu z istniejących bogów, ale i nie marnującym swej energii na udowadnianie, że tak naprawdę boga nie ma, zaś wszystkie religie to pic na wodę i fotomontaż."
+Bielik-PL-Minitron-7B-v3.0-Instruct,dropped,pl_pdb-ud-train.conllu,26621,7,7,0,-1,True,Nie stanie się nam nic złego.,Stanie się nam nic złego.
+Bielik-PL-Minitron-7B-v3.0-Instruct,dropped,pl_pdb-ud-dev.conllu,35180,6,6,0,-1,True,- Nie zauważyłem nic takiego.,- Zauważyłem nic takiego.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_lfg-ud-train.conllu,780,7,6,-1,0,True,Bieda nigdy nie przychodzi sama.,Nie bieda nigdy przychodzi sama.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_lfg-ud-train.conllu,5909,7,6,-1,0,True,Niczego mi nie oszczędzono.,Nie niczego mi oszczędzono.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_lfg-ud-train.conllu,6218,6,7,1,0,True,Nie odzywa się nikt.,Odzywa nie się nikt.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_lfg-ud-train.conllu,6322,6,8,2,0,True,Nie rzekła nic na to.,Rzekła nic nie na to.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_lfg-ud-train.conllu,6323,6,7,1,0,True,Nie różnią się one niczym.,Różnią nie się one niczym.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_lfg-ud-train.conllu,6394,11,12,1,0,True,Nie uważał siebie nigdy za lepszego od obu tych kolegów.,Uważał nie siebie nigdy za lepszego od obu tych kolegów.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_lfg-ud-train.conllu,6736,6,5,-1,0,True,Nikogo nie naśladuje.,Nie nikogo naśladuje.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_lfg-ud-train.conllu,6737,6,5,-1,0,True,Nikogo nie odnaleziono.,Nie nikogo odnaleziono.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_lfg-ud-train.conllu,6738,7,6,-1,0,True,Nikogo nie werbowałam.,Nie nikogo werbowałam.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_lfg-ud-train.conllu,6739,6,5,-1,0,True,Nikogo nie zmuszamy.,Nie nikogo zmuszamy.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_lfg-ud-train.conllu,6741,10,9,-1,0,True,– Nikomu nie ufam.,– Nie nikomu ufam.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_lfg-ud-train.conllu,7700,7,6,-1,0,True,Państwu to nic nie mówi?,Nie państwu to nic mówi?
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_lfg-ud-train.conllu,10140,8,6,-2,0,True,Sąsiadów nikt sobie nie wybiera.,Nie sąsiadów nikt sobie wybiera.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_lfg-ud-train.conllu,10313,7,6,-1,0,True,Takiego go nigdy nie widziałem.,Nie takiego go nigdy widziałem.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_lfg-ud-train.conllu,13705,6,5,-1,0,True,Żadne nie wiedziało.,Nie żadne wiedziało.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_lfg-ud-train.conllu,13749,12,11,-1,0,True,"Żołnierz nigdy nie wie, kiedy je po raz ostatni.","Nie żołnierz nigdy wie, kiedy je po raz ostatni."
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_lfg-ud-dev.conllu,14517,5,4,-1,0,True,Niczego nie czuję.,Nie niczego czuję.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_lfg-ud-dev.conllu,14518,6,5,-1,0,True,Niczego nie zamknie.,Nie niczego zamknie.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_lfg-ud-dev.conllu,14595,6,7,1,0,True,- Nie zauważyłem nic takiego.,- Zauważyłem nie nic takiego.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_lfg-ud-dev.conllu,14624,5,4,-1,0,True,Nikogo nie było.,Nie nikogo było.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_lfg-ud-dev.conllu,15036,17,16,-1,0,True,"Słabo wyszkolone, źle wyposażone, chorowite nie obroni przed nikim.","Nie słabo wyszkolone, źle wyposażone, chorowite obroni przed nikim."
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_lfg-ud-test.conllu,16326,6,5,-1,0,True,- Nie widział pan nikogo?,- Widział pan nikogo?
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_lfg-ud-test.conllu,16366,7,6,-1,0,True,Nikomu nic się nie stało.,Nie nikomu nic się stało.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_pdb-ud-train.conllu,19187,6,5,-1,0,True,Nikogo nie naśladuje.,Nie nikogo naśladuje.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_pdb-ud-train.conllu,19515,6,5,-1,0,True,Żadne nie wiedziało.,Nie żadne wiedziało.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_pdb-ud-train.conllu,19767,6,5,-1,0,True,Nikogo nie odnaleziono.,Nie nikogo odnaleziono.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_pdb-ud-train.conllu,23849,22,23,1,0,True,"Nie zapominajmy nigdy o śmierci i o wieczności, - tak jak nam to doradza Pismo święte.","Zapominajmy nigdy nie o śmierci i o wieczności, - tak jak nam to doradza Pismo święte."
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_pdb-ud-train.conllu,24035,43,44,1,0,True,"Nie oddającym czci żadnemu z istniejących bogów, ale i nie marnującym swej energii na udowadnianie, że tak naprawdę boga nie ma, zaś wszystkie religie to pic na wodę i fotomontaż.","Oddającym nie czci żadnemu z istniejących bogów, ale i nie marnującym swej energii na udowadnianie, że tak naprawdę boga nie ma, zaś wszystkie religie to pic na wodę i fotomontaż."
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_pdb-ud-train.conllu,25916,27,28,1,0,True,"Otóż Clintonowi nigdy nie zarzucono, że ma brata przyrodniego, którego niepodobna zaliczyć do budzących szacunek obywateli.","Nie otóż Clintonowi nigdy zarzucono, że ma brata przyrodniego, którego niepodobna zaliczyć do budzących szacunek obywateli."
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_pdb-ud-train.conllu,26621,7,8,1,0,True,Nie stanie się nam nic złego.,Stanie nie się nam nic złego.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_pdb-ud-train.conllu,28140,14,13,-1,0,True,"Oskarżony nie ma w całej Francji nikogo z rodziny, jest sam.","Nie oskarżony ma w całej Francji nikogo z rodziny, jest sam."
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_pdb-ud-train.conllu,28767,7,6,-1,0,True,Nikomu nic się nie stało.,Nie nikomu nic się stało.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_pdb-ud-train.conllu,30665,17,16,-1,0,True,"Nikomu wówczas nie przeszkadzało, jeśli za kierownicą siedział facet z nakrytą głową.","Nie nikomu wówczas przeszkadzało, jeśli za kierownicą siedział facet z nakrytą głową."
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_pdb-ud-train.conllu,30886,39,37,-2,0,True,"Amatorowi bicykla nic się na szczęście nie stało, ale poszkodowany został odwieziony do szpitala przez pogotowie, a straż pożarna szybko uwinęła się przy likwidacji skutków kolizji.","Nie amatorowi bicykla nic się na szczęście stało, ale poszkodowany został odwieziony do szpitala przez pogotowie, a straż pożarna szybko uwinęła się przy likwidacji skutków kolizji."
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_pdb-ud-train.conllu,31280,43,42,-1,0,True,"Dalsze oględziny prasy nie wniosły już nic nowego, tyle tylko, że dane o liczbie ofiar i liczbie poszkodowanych odbiegały od siebie w poszczególnych dziennikach, czego nie omieszkał odnotować w tabeli.","Nie dalsze oględziny prasy wniosły już nic nowego, tyle tylko, że dane o liczbie ofiar i liczbie poszkodowanych odbiegały od siebie w poszczególnych dziennikach, czego nie omieszkał odnotować w tabeli."
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_pdb-ud-dev.conllu,35180,6,7,1,0,True,- Nie zauważyłem nic takiego.,- Zauważyłem nie nic takiego.
+Bielik-PL-Minitron-7B-v3.0-Instruct,moved,pl_pdb-ud-test.conllu,39200,13,12,-1,0,True,Głośna muzyka i bycie niemiłym niczego nie rozwiąże.,Nie głośna muzyka i bycie niemiłym niczego rozwiąże.
+Qwen2.5-3B-Instruct,dropped,pl_lfg-ud-train.conllu,5921,24,24,0,-1,True,"Nie był nigdy na polowaniu, a całą sympatię rezerwował dla zwierzyny.","Był nigdy na polowaniu, a całą sympatię rezerwował dla zwierzyny."
+Qwen2.5-3B-Instruct,dropped,pl_lfg-ud-train.conllu,5934,24,24,0,-1,True,"Nie były nigdy wydawane, przechowywaliśmy je w archiwum rodzinnym.","Były nigdy wydawane, przechowywaliśmy je w archiwum rodzinnym."
+Qwen2.5-3B-Instruct,dropped,pl_lfg-ud-train.conllu,5941,10,11,1,-1,True,- Nie będzie to nic kosztowało.,- Będzie to nic kosztowało.
+Qwen2.5-3B-Instruct,dropped,pl_lfg-ud-train.conllu,5968,11,11,0,-1,True,"Nie chciałem być niczym, nawet anarchistą.","Chciałem być niczym, nawet anarchistą."
+Qwen2.5-3B-Instruct,dropped,pl_lfg-ud-train.conllu,6193,13,13,0,-1,True,"Nie mówił nic, a ona zrozumiała.","Mówił nic, a ona zrozumiała."
+Qwen2.5-3B-Instruct,dropped,pl_lfg-ud-train.conllu,6314,8,8,0,-1,True,Nie rozumiałem nawet nic.,Rozumiałem nawet nic.
+Qwen2.5-3B-Instruct,dropped,pl_lfg-ud-train.conllu,6323,8,8,0,-1,True,Nie różnią się one niczym.,Różnią się one niczym.
+Qwen2.5-3B-Instruct,dropped,pl_lfg-ud-train.conllu,6394,20,20,0,-1,True,Nie uważał siebie nigdy za lepszego od obu tych kolegów.,Uważał siebie nigdy za lepszego od obu tych kolegów.
+Qwen2.5-3B-Instruct,dropped,pl_lfg-ud-train.conllu,6409,9,9,0,-1,True,Nie widzi już nic dalej.,Widzi już nic dalej.
+Qwen2.5-3B-Instruct,dropped,pl_lfg-ud-train.conllu,6490,15,15,0,-1,True,"Nie zajedziesz nigdy, nie odwiedzisz.","Zajedziesz nigdy, nie odwiedzisz."
+Qwen2.5-3B-Instruct,dropped,pl_pdb-ud-train.conllu,21592,56,56,0,-1,True,"Nie byłoby w tym nic nadzwyczajnego, gdyby nie fakt, że w Polsce zrobiła Glavani niesłychaną karierę, kończąc jako arystokratka i pani na legendarnej Sofiówce.","byłoby w tym nic nadzwyczajnego, gdyby nie fakt, że w Polsce zrobiła Glavani niesłychaną karierę, kończąc jako arystokratka i pani na legendarnej Sofiówce."
+Qwen2.5-3B-Instruct,dropped,pl_pdb-ud-train.conllu,23341,26,26,0,-1,True,"Nie mówił nic, pozwalając biernie przenosić się, układać, okrywać.","Mówił nic, pozwalając biernie przenosić się, układać, okrywać."
+Qwen2.5-3B-Instruct,dropped,pl_pdb-ud-train.conllu,23849,29,29,0,-1,True,"Nie zapominajmy nigdy o śmierci i o wieczności, - tak jak nam to doradza Pismo święte.","Zapominajmy nigdy o śmierci i o wieczności, - tak jak nam to doradza Pismo święte."
+Qwen2.5-3B-Instruct,dropped,pl_pdb-ud-train.conllu,30708,65,65,0,-1,True,"Nie byłoby w tym nic złego (w końcu wszystko jest dla ludzi, a ksiądz to też mężczyzna) gdyby nie to, że ksiądz to jednak ksiądz i komu jak komu, ale jemu właśnie nie bardzo wypada, tak przy ludziach.","byłoby w tym nic złego (w końcu wszystko jest dla ludzi, a ksiądz to też mężczyzna) gdyby nie to, że ksiądz to jednak ksiądz i komu jak komu, ale jemu właśnie nie bardzo wypada, tak przy ludziach."
+Qwen2.5-3B-Instruct,dropped,pl_pdb-ud-dev.conllu,37096,30,28,-2,-1,True,"Nie powiedziała mu nic, kiedy poszedł do szkoły i zgłosił się na miejsce Erniego Holma.","powiedziała mu nic, kiedy poszedł do szkoły i zgłosił się na miejsce Erniego Holma."
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,780,11,10,-1,0,True,Bieda nigdy nie przychodzi sama.,Nie bieda nigdy przychodzi sama.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,1780,14,13,-1,0,True,Czy naprawdę Dior nie robi nic droższego?,Nie czy naprawdę Dior robi nic droższego?
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,3655,22,21,-1,0,True,"Jej mąż nigdzie nie pracował, ale nie mieli materialnych kłopotów.","Nie jej mąż nigdzie pracował, ale nie mieli materialnych kłopotów."
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,3658,17,16,-1,0,True,"Jej nikt nie podskoczy, nawet w Babilonie.","Nie jej nikt podskoczy, nawet w Babilonie."
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,4977,10,9,-1,0,True,- Mnie już nic nie zdziwi.,- Nie mnie już nic zdziwi.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,5789,13,12,-1,0,True,Nasze działania nie zagrażają nikomu.,Nie nasze działania zagrażają nikomu.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,5909,12,11,-1,0,True,Niczego mi nie oszczędzono.,Nie niczego mi oszczędzono.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,5921,24,25,1,0,True,"Nie był nigdy na polowaniu, a całą sympatię rezerwował dla zwierzyny.","Był nigdy nie na polowaniu, a całą sympatię rezerwował dla zwierzyny."
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,5934,24,25,1,0,True,"Nie były nigdy wydawane, przechowywaliśmy je w archiwum rodzinnym.","Były nie nigdy wydawane, przechowywaliśmy je w archiwum rodzinnym."
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,5941,10,12,2,0,True,- Nie będzie to nic kosztowało.,- Będzie nie to nic kosztowało.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,5968,11,12,1,0,True,"Nie chciałem być niczym, nawet anarchistą.","Chciałem nie być niczym, nawet anarchistą."
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,6193,13,14,1,0,True,"Nie mówił nic, a ona zrozumiała.","Mówił nie nic, a ona zrozumiała."
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,6314,8,9,1,0,True,Nie rozumiałem nawet nic.,Rozumiałem nie nawet nic.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,6323,8,9,1,0,True,Nie różnią się one niczym.,Różnią nie się one niczym.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,6394,20,21,1,0,True,Nie uważał siebie nigdy za lepszego od obu tych kolegów.,Uważał nie siebie nigdy za lepszego od obu tych kolegów.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,6409,9,10,1,0,True,Nie widzi już nic dalej.,Widzi nie już nic dalej.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,6490,15,16,1,0,True,"Nie zajedziesz nigdy, nie odwiedzisz.","Zajedziesz nie nigdy, nie odwiedzisz."
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,6715,10,9,-1,0,True,Nigdy by go nie zmienił.,Nie nigdy by go zmienił.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,6716,23,22,-1,0,True,"Nigdy bym nie pomyślał, że spotkam tu kiedyś pana.","Nie nigdy bym pomyślał, że spotkam tu kiedyś pana."
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,6717,20,19,-1,0,True,"Nigdy jednak nie sprecyzował, jakie zmiany planuje w Rosji.","Nie nigdy jednak sprecyzował, jakie zmiany planuje w Rosji."
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,6719,10,9,-1,0,True,Nigdy nie była tak ordynarna!,Nie nigdy była tak ordynarna!
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,6720,15,14,-1,0,True,Nigdy nie było tak wielkie i tak wspaniałe.,Nie nigdy było tak wielkie i tak wspaniałe.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,6724,19,18,-1,0,True,"Nigdy nie wiem, czy mam wstać, czy siedzieć.","Nie nigdy wiem, czy mam wstać, czy siedzieć."
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,6728,8,7,-1,0,True,Nigdy się nie bał.,Nie nigdy się bał.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,6729,9,8,-1,0,True,Nigdy się nie rozumieli.,Nie nigdy się rozumieli.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,6730,9,8,-1,0,True,Nigdy tego nie jadłam!,Nie nigdy tego jadłam!
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,6732,14,13,-1,0,True,- Nigdy wcześniej pan się z nim nie spotkał?,- Nie nigdy wcześniej pan się z nim spotkał?
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,6733,28,27,-1,0,True,"Nigdy wcześniej w tak wielkiej imprezie sportowej, i tak prestiżowej, nie startowaliśmy.","Nie nigdy wcześniej w tak wielkiej imprezie sportowej, i tak prestiżowej, startowaliśmy."
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,6734,14,13,-1,0,True,- Nigdy zapalniczkami nie handlowałem.,- Nie nigdy zapalniczkami handlowałem.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,6736,9,8,-1,0,True,Nikogo nie naśladuje.,Nie nikogo naśladuje.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,6737,10,9,-1,0,True,Nikogo nie odnaleziono.,Nie nikogo odnaleziono.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,6738,9,8,-1,0,True,Nikogo nie werbowałam.,Nie nikogo werbowałam.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,6739,9,8,-1,0,True,Nikogo nie zmuszamy.,Nie nikogo zmuszamy.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,7700,8,7,-1,0,True,Państwu to nic nie mówi?,Nie państwu to nic mówi?
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,8215,11,10,-1,0,True,Polski lud w nic nie wierzy.,Nie polski lud w nic wierzy.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,8779,17,14,-3,0,True,Przecież nikt ich z partii nie wyrzucił.,Nie przecież nikt ich z partii wyrzucił.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,8979,13,12,-1,0,True,- Przy tobie niczego się nie lękam.,- Nie przy tobie niczego się lękam.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,10140,12,11,-1,0,True,Sąsiadów nikt sobie nie wybiera.,Nie sąsiadów nikt sobie wybiera.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-train.conllu,10313,11,10,-1,0,True,Takiego go nigdy nie widziałem.,Nie takiego go nigdy widziałem.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-dev.conllu,13981,10,9,-1,0,True,- Czy pani to nic nie mówi?,- Nie czy pani to nic mówi?
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-dev.conllu,14168,24,23,-1,0,True,"Ireneusz Migdał nigdy nie myślał, że będzie pracował przy zmarłych.","Nie Ireneusz Migdał nigdy myślał, że będzie pracował przy zmarłych."
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-dev.conllu,14517,7,6,-1,0,True,Niczego nie czuję.,Nie niczego czuję.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-dev.conllu,14518,8,7,-1,0,True,Niczego nie zamknie.,Nie niczego zamknie.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-dev.conllu,14624,6,5,-1,0,True,Nikogo nie było.,Nie nikogo było.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-dev.conllu,14860,18,15,-3,0,True,Przecież szczeniakowi nikt się nie tłumaczy.,Nie przecież szczeniakowi nikt się tłumaczy.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-dev.conllu,15036,24,23,-1,0,True,"Słabo wyszkolone, źle wyposażone, chorowite nie obroni przed nikim.","Nie słabo wyszkolone, źle wyposażone, chorowite obroni przed nikim."
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-dev.conllu,15412,24,23,-1,0,True,"Za pierwszym nic nie widziałam, bo zalałam się łzami już na samym początku.","Nie za pierwszym nic widziałam, bo zalałam się łzami już na samym początku."
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-test.conllu,15755,18,17,-1,0,True,"Czy nigdy twoje wody nie opadną, nie wyschną?","Nie czy nigdy twoje wody opadną, nie wyschną?"
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-test.conllu,15807,26,25,-1,0,True,"Dlatego nigdy się ich nie kąpie, bo mogą się przeziębić i zginąć.","Nie dlatego nigdy się ich kąpie, bo mogą się przeziębić i zginąć."
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-test.conllu,15850,12,11,-1,0,True,Dzisiaj nie będę już pytał nikogo.,Nie dzisiaj będę już pytał nikogo.
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-test.conllu,16326,8,7,-1,0,True,- Nie widział pan nikogo?,- Widział pan nikogo?
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-test.conllu,16363,39,38,-1,0,True,"Nigdy nie przestajemy o Nim mówić, aby Jego imię rozbrzmiewało aż po krańce świata, na wieki wieków.","Nie nigdy przestajemy o Nim mówić, aby Jego imię rozbrzmiewało aż po krańce świata, na wieki wieków."
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-test.conllu,16365,26,25,-1,0,True,"Nigdy też nie dopuściła, żeby pracownik socjalny mógł z Wandą porozmawiać.","Nie nigdy też dopuściła, żeby pracownik socjalny mógł z Wandą porozmawiać."
+Qwen2.5-3B-Instruct,moved,pl_lfg-ud-test.conllu,16366,10,9,-1,0,True,Nikomu nic się nie stało.,Nie nikomu nic się stało.
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-train.conllu,19187,9,8,-1,0,True,Nikogo nie naśladuje.,Nie nikogo naśladuje.
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-train.conllu,19337,17,16,-1,0,True,"Jej nikt nie podskoczy, nawet w Babilonie.","Nie jej nikt podskoczy, nawet w Babilonie."
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-train.conllu,19767,10,9,-1,0,True,Nikogo nie odnaleziono.,Nie nikogo odnaleziono.
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-train.conllu,20305,10,9,-1,0,True,- Mnie już nic nie zdziwi.,- Nie mnie już nic zdziwi.
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-train.conllu,21035,8,7,-1,0,True,Nigdy się nie bał.,Nie nigdy się bał.
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-train.conllu,21325,22,21,-1,0,True,"Jej mąż nigdzie nie pracował, ale nie mieli materialnych kłopotów.","Nie jej mąż nigdzie pracował, ale nie mieli materialnych kłopotów."
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-train.conllu,21560,20,19,-1,0,True,"Nigdy jednak nie sprecyzował, jakie zmiany planuje w Rosji.","Nie nigdy jednak sprecyzował, jakie zmiany planuje w Rosji."
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-train.conllu,21592,56,57,1,0,True,"Nie byłoby w tym nic nadzwyczajnego, gdyby nie fakt, że w Polsce zrobiła Glavani niesłychaną karierę, kończąc jako arystokratka i pani na legendarnej Sofiówce.","Byłoby nie w tym nic nadzwyczajnego, gdyby nie fakt, że w Polsce zrobiła Glavani niesłychaną karierę, kończąc jako arystokratka i pani na legendarnej Sofiówce."
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-train.conllu,22810,33,32,-1,0,True,"Nigdy nie zauważyłem, by padał na mnie jakiś cień, bym pozostawał w czyimś cieniu.","Nie nigdy zauważyłem, by padał na mnie jakiś cień, bym pozostawał w czyimś cieniu."
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-train.conllu,23341,26,27,1,0,True,"Nie mówił nic, pozwalając biernie przenosić się, układać, okrywać.","Mówił nie nic, pozwalając biernie przenosić się, układać, okrywać."
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-train.conllu,23849,29,30,1,0,True,"Nie zapominajmy nigdy o śmierci i o wieczności, - tak jak nam to doradza Pismo święte.","Zapominajmy nigdy nie o śmierci i o wieczności, - tak jak nam to doradza Pismo święte."
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-train.conllu,25006,42,41,-1,0,True,"Projekt uchwały nie ma nic wspólnego z opracowaniem przyszłościowego, spójnego systemu cen, kierowanego przez mechanizmy ekonomiczne.","Nie projekt uchwały ma nic wspólnego z opracowaniem przyszłościowego, spójnego systemu cen, kierowanego przez mechanizmy ekonomiczne."
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-train.conllu,25866,27,26,-1,0,True,"Nigdy nie przypuszczał, że jest aż do tego stopnia nędzny i słaby.","Nie nigdy przypuszczał, że jest aż do tego stopnia nędzny i słaby."
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-train.conllu,27361,57,56,-1,0,True,"Dlaczego nikt nie przypomni Wałęsie, że 5 lat temu, kiedy kontrkandydatem był S. Tymiński, wybrano jego - Wałęsę - jako tzw. mniejsze zło.","Nie dlaczego nikt przypomni Wałęsie, że 5 lat temu, kiedy kontrkandydatem był S. Tymiński, wybrano jego - Wałęsę - jako tzw. mniejsze zło."
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-train.conllu,28140,20,19,-1,0,True,"Oskarżony nie ma w całej Francji nikogo z rodziny, jest sam.","Nie oskarżony ma w całej Francji nikogo z rodziny, jest sam."
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-train.conllu,28767,10,9,-1,0,True,Nikomu nic się nie stało.,Nie nikomu nic się stało.
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-train.conllu,29062,36,35,-1,0,True,"Gdyby wiedział, nigdy, przenigdy by się to nie zdarzyło, bezwzględnie przyrzeka poprawę.","Nie gdyby wiedział, nigdy, przenigdy by się to zdarzyło, bezwzględnie przyrzeka poprawę."
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-train.conllu,30318,20,18,-2,0,True,"Dziś już nikt nie mówi, że można chrystianizować mieczem.","Nie dziś już nikt mówi, że można chrystianizować mieczem."
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-train.conllu,30665,33,32,-1,0,True,"Nikomu wówczas nie przeszkadzało, jeśli za kierownicą siedział facet z nakrytą głową.","Nie nikomu wówczas przeszkadzało, jeśli za kierownicą siedział facet z nakrytą głową."
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-train.conllu,30708,65,66,1,0,True,"Nie byłoby w tym nic złego (w końcu wszystko jest dla ludzi, a ksiądz to też mężczyzna) gdyby nie to, że ksiądz to jednak ksiądz i komu jak komu, ale jemu właśnie nie bardzo wypada, tak przy ludziach.","Byłoby nie w tym nic złego (w końcu wszystko jest dla ludzi, a ksiądz to też mężczyzna) gdyby nie to, że ksiądz to jednak ksiądz i komu jak komu, ale jemu właśnie nie bardzo wypada, tak przy ludziach."
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-train.conllu,30734,10,9,-1,0,True,Czemu ryba nic nie gada?,Nie czemu ryba nic gada?
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-train.conllu,32057,18,17,-1,0,True,"Nigdy nie dałam jej odczuć, że nie jest różowo.","Nie nigdy dałam jej odczuć, że nie jest różowo."
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-train.conllu,32281,50,49,-1,0,True,"Wielu mieszkańców regionu – zwłaszcza młodych – nigdy nie było w Europie Zachodniej, zaś liberalizacja systemu wizowego bez wątpienia stworzy wiele możliwości kontaktów i wymian.","Nie wielu mieszkańców regionu – zwłaszcza młodych – nigdy było w Europie Zachodniej, zaś liberalizacja systemu wizowego bez wątpienia stworzy wiele możliwości kontaktów i wymian."
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-dev.conllu,36302,63,62,-1,0,True,"Jeśli działania osłonowe (zwrot akcyzy w określonych przypadkach) rząd uznaje za operację skomplikowaną, nie pozostaje nic innego, jak nasilić walkę z oszustami i przestępcami.","Nie jeśli działania osłonowe (zwrot akcyzy w określonych przypadkach) rząd uznaje za operację skomplikowaną, pozostaje nic innego, jak nasilić walkę z oszustami i przestępcami."
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-dev.conllu,36949,12,11,-1,0,True,Czy Tobie się tam nigdy nie nudzi?,Nie czy Tobie się tam nigdy nudzi?
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-dev.conllu,36994,20,21,1,0,True,Nie widzę jednak żadnego z tych proponowanych środków w programie pracy.,Widzę nie jednak żadnego z tych proponowanych środków w programie pracy.
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-test.conllu,37389,39,38,-1,0,True,"Nigdy nie przestajemy o Nim mówić, aby Jego imię rozbrzmiewało aż po krańce świata, na wieki wieków.","Nie nigdy przestajemy o Nim mówić, aby Jego imię rozbrzmiewało aż po krańce świata, na wieki wieków."
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-test.conllu,37707,26,25,-1,0,True,"Dlatego nigdy się ich nie kąpie, bo mogą się przeziębić i zginąć.","Nie dlatego nigdy się ich kąpie, bo mogą się przeziębić i zginąć."
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-test.conllu,38825,36,35,-1,0,True,"Przy możliwościach, jakie niesie współczesna medycyna, nikt nie powinien ślepnąć z powodu cukrzycy.","Nie przy możliwościach, jakie niesie współczesna medycyna, nikt powinien ślepnąć z powodu cukrzycy."
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-test.conllu,39080,22,21,-1,0,True,"Nigdy nie uwierzysz, co mój ukochany mąż ma zamiar zrobić.","Nie nigdy uwierzysz, co mój ukochany mąż ma zamiar zrobić."
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-test.conllu,39179,11,9,-2,0,True,Nawet jeśli nic z tego nie wynika.,Nie nawet jeśli nic z tego wynika.
+Qwen2.5-3B-Instruct,moved,pl_pdb-ud-test.conllu,39302,18,17,-1,0,True,Przynajmniej nikt nie próbował mnie ostatnio powiesić.,Nie przynajmniej nikt próbował mnie ostatnio powiesić.

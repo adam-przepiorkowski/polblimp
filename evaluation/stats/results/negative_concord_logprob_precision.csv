@@ -1,0 +1,13 @@
+model,abs_logp_from,abs_logp_to,n,bf16_step,share_on_bf16_grid,exact_ties_in_model
+Bielik-1.5B-v3,32,64,1352,0.25,1.0,4
+Bielik-1.5B-v3,64,128,616,0.5,1.0,4
+Bielik-1.5B-v3,128,256,80,1.0,1.0,4
+Bielik-1.5B-v3,256,512,6,2.0,1.0,4
+Bielik-PL-Minitron-7B-v3.0-Instruct,32,64,1255,0.25,1.0,8
+Bielik-PL-Minitron-7B-v3.0-Instruct,64,128,646,0.5,1.0,8
+Bielik-PL-Minitron-7B-v3.0-Instruct,128,256,80,1.0,1.0,8
+Bielik-PL-Minitron-7B-v3.0-Instruct,256,512,8,2.0,1.0,8
+Qwen2.5-3B-Instruct,32,64,286,0.25,1.0,29
+Qwen2.5-3B-Instruct,64,128,1266,0.5,1.0,29
+Qwen2.5-3B-Instruct,128,256,624,1.0,1.0,29
+Qwen2.5-3B-Instruct,256,512,67,2.0,1.0,29

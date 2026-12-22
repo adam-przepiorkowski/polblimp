@@ -1,0 +1,375 @@
+dataset,model,conllu_index,syntactic_log_probability,unsyntactic_log_probability,syntactic_nr_of_tokens,unsyntactic_nr_of_tokens,syntactic_sentence,unsyntactic_sentence,syntax_type
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,82,-65.5,-80.0,13,13,- A ja się nigdy nie przyzwyczaję do tego barbarzyństwa.,- A ja się nigdy przyzwyczaję nie do tego barbarzyństwa.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,143,-50.75,-46.5,6,6,A my nic nie robimy.,Nie a my nic robimy.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,152,-65.5,-76.5,11,11,A nerwowe ruchy nikomu nie wyszłyby na dobre.,A nerwowe ruchy nikomu wyszłyby nie na dobre.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,177,-52.0,-59.0,10,10,A pan nigdy się z nimi nie zetknął?,Nie a pan nigdy się z nimi zetknął?,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,228,-48.5,-55.75,8,8,A tobie nie powiedział nic o niej?,A tobie powiedział nic nie o niej?,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,239,-58.0,-63.5,11,11,"A ty, Adam, nic nie kombinuj.","Nie a ty, Adam, nic kombinuj.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,291,-33.75,-45.5,6,6,Administrator nic nie powiedział.,Nie administrator nic powiedział.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,441,-37.25,-45.5,5,5,Ale nic nie powiedziałem.,Nie ale nic powiedziałem.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,469,-70.5,-81.5,13,13,"Ale nikt nie powiedział,że te pumy nie mają młodych?","Nie ale nikt powiedział,że te pumy nie mają młodych?",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,664,-36.5,-50.75,6,6,Artur nigdy nie pije.,Nie Artur nigdy pije.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,729,-54.5,-63.25,10,10,Basia nie dostała dziś nic na targu.,Basia dostała dziś nic nie na targu.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,780,-39.0,-47.25,7,6,Bieda nigdy nie przychodzi sama.,Nie bieda nigdy przychodzi sama.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,1059,-56.5,-63.5,10,10,Bóg nigdy nie karał sam występujących przeciwko niemu.,Bóg nigdy karał sam nie występujących przeciwko niemu.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,1780,-64.0,-70.5,11,11,Czy naprawdę Dior nie robi nic droższego?,Nie czy naprawdę Dior robi nic droższego?,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,1794,-56.0,-68.5,12,12,- Czy nie widziała pani nigdy takiego pajacyka?,- Czy widziała nie pani nigdy takiego pajacyka?,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,1796,-50.0,-57.25,9,9,Czy nikt nie zagrozi złodziejowi.,Czy nikt zagrozi nie złodziejowi.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,2183,-63.5,-67.5,9,9,Do końca nie wydała żadnego ze swych wspólników.,Nie do końca wydała żadnego ze swych wspólników.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,2193,-51.5,-67.0,8,8,Do niczego nie przyznała się podczas badań.,Do niczego przyznała nie się podczas badań.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,2202,-38.25,-44.75,6,6,Do pomocy nie miał nikogo.,Nie do pomocy miał nikogo.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,2487,-64.0,-98.5,15,15,Dzielnicy centralnej nie powstydziłaby się żadna ze stolic europejskich.,Dzielnicy centralnej powstydziłaby nie się żadna ze stolic europejskich.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,2840,-37.5,-49.25,7,7,- Grzeczność nic nie kosztuje.,- Nie grzeczność nic kosztuje.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,3008,-40.25,-44.0,10,10,– i nic się nie działo?,– Nie i nic się działo?,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,3013,-41.5,-53.0,9,9,I nie ma pan nic do ukrycia.,I ma nie pan nic do ukrycia.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,3024,-38.25,-47.0,7,7,- I nikt nie zginie?,- Nie i nikt zginie?,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,3378,-56.0,-69.0,10,10,"- Jak ciocię kocham, nic nie widać.","- Nie jak ciocię kocham, nic widać.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,3494,-67.5,-83.0,16,16,"- Jakby kładli śnieg z dołu do góry, nic by się nie stało.","- Nie jakby kładli śnieg z dołu do góry, nic by się stało.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,3534,-49.0,-69.0,12,12,Jakoś nie spodziewam się żadnej z tych trzech rzeczy.,Jakoś spodziewam nie się żadnej z tych trzech rzeczy.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,3555,-55.5,-69.0,9,9,Janka nic nie odpowiada i zamyka drzwi.,Nie Janka nic odpowiada i zamyka drzwi.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,3655,-65.5,-70.5,13,13,"Jej mąż nigdzie nie pracował, ale nie mieli materialnych kłopotów.","Nie jej mąż nigdzie pracował, ale nie mieli materialnych kłopotów.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,3658,-60.0,-62.75,12,12,"Jej nikt nie podskoczy, nawet w Babilonie.","Nie jej nikt podskoczy, nawet w Babilonie.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,3890,-36.0,-41.75,5,5,Jutro nigdy nie umiera.,Nie jutro nigdy umiera.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,3952,-68.0,-80.5,14,14,Kaczka bez brata nikogo nie ugryzie w łydkę.,Kaczka bez brata nikogo ugryzie nie w łydkę.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,3953,-68.5,-81.0,14,14,Kaczka bez brata nikogo nie ugryzie w łydkę.,Kaczka bez brata nikogo ugryzie nie w łydkę.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,3954,-68.5,-81.0,14,14,Kaczka bez brata nikogo nie ugryzie w łydkę.,Kaczka bez brata nikogo ugryzie nie w łydkę.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,4514,-75.5,-96.0,16,16,Lisiecki nie włączył się w żadną z grup rozmawiających o rajdzie.,Lisiecki włączył nie się w żadną z grup rozmawiających o rajdzie.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,4977,-31.75,-45.5,8,8,- Mnie już nic nie zdziwi.,- Nie mnie już nic zdziwi.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5543,-39.0,-71.5,11,11,Na szczęście nigdy nie spotkałam się z tym problemem.,Na szczęście nigdy spotkałam nie się z tym problemem.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5544,-38.75,-50.0,8,8,Na szczęście nikt na nią nie patrzy.,Nie na szczęście nikt na nią patrzy.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5573,-49.0,-58.25,8,8,Na walizki nikt nawet nie spojrzał.,Nie na walizki nikt nawet spojrzał.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5789,-43.5,-47.25,7,7,Nasze działania nie zagrażają nikomu.,Nie nasze działania zagrażają nikomu.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5873,-47.25,-55.75,9,9,"- Nic ci nie zrobi, znam go.","- Nie nic ci zrobi, znam go.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5874,-43.25,-37.0,5,5,Nic go nie obchodzi.,Nie nic go obchodzi.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5875,-43.5,-51.75,7,7,Nic już chyba nie było słychać.,Nie nic już chyba było słychać.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5876,-40.5,-43.0,5,5,Nic lepszego nie mamy.,Nie nic lepszego mamy.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5878,-41.5,-50.75,9,9,Nic nie mogło się z tym równać.,Nie nic mogło się z tym równać.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5879,-35.25,-44.0,6,6,"Nic nie mów, proszę.","Nie nic mów, proszę.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5880,-28.5,-43.0,5,5,- Nic nie mów...,- Nie nic mów...,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5881,-32.5,-37.25,4,4,Nic nie mówiła.,Nie nic mówiła.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5882,-39.0,-48.5,8,8,– nic nie mówiła..,– nie nic mówiła..,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5883,-38.5,-44.5,8,8,"Nic nie pamiętam, nic nie rozumiem.","Nie nic pamiętam, nic nie rozumiem.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5884,-30.75,-37.25,4,4,Nic nie słyszał.,Nie nic słyszał.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5885,-30.25,-36.0,4,4,Nic nie widać.,Nie nic widać.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5886,-34.0,-42.25,8,8,– nic nie widzi.,– nie nic widzi.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5887,-34.0,-42.25,8,8,– nic nie widzi.,– nie nic widzi.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5888,-37.5,-42.25,9,9,"Nic nie widziałam, nic nie słyszałam.","Nie nic widziałam, nic nie słyszałam.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5889,-50.75,-61.25,8,8,"Nic nie wie, cielęcina.","Nic wie, nie cielęcina.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5890,-92.5,-101.5,20,20,"Nic nie wiem o tym, by po moim aresztowaniu pan mecenas doradzał Barbarze.","Nic wiem nie o tym, by po moim aresztowaniu pan mecenas doradzał Barbarze.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5891,-30.75,-38.5,4,4,Nic nie wychodzi.,Nie nic wychodzi.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5892,-35.25,-39.5,5,5,Nic nie wyczynia.,Nie nic wyczynia.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5893,-104.5,-108.0,20,20,"Nic nie wynika z faktu dosłownego ożywiania tekstu, skoro papier jest jego ostatnim powiernikiem.","Nic wynika nie z faktu dosłownego ożywiania tekstu, skoro papier jest jego ostatnim powiernikiem.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5894,-40.25,-47.5,6,6,Nic nie wypada na zewnątrz.,Nie nic wypada na zewnątrz.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5895,-52.25,-58.75,10,10,"Nic nie wyprawiała, bo nic nie robiła.","Nie nic wyprawiała, bo nic nie robiła.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5897,-38.25,-46.5,6,6,- Nic nie zeznaję.,- Nie nic zeznaję.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5898,-35.5,-41.0,5,5,Nic nie zmieniamy.,Nie nic zmieniamy.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5899,-32.0,-37.5,8,8,– nic nie zrobisz.,– Nie nic zrobisz.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5900,-28.375,-40.5,6,6,- Nic się nie bój.,- Nie nic się bój.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5901,-34.5,-37.75,5,5,Nic się nie pojawia .,Nie nic się pojawia.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5902,-26.625,-35.25,5,5,Nic się nie zmienia.,Nie nic się zmienia.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5903,-47.0,-60.75,10,10,"- ""Nic takiego jeszcze się nie dzieje.""","- Nie ""Nic takiego jeszcze się dzieje.""",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5904,-44.0,-39.0,5,5,Nic takiego nie powiedziała.,Nie nic takiego powiedziała.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5905,-35.75,-40.75,6,6,Nic z tego nie rozumiał.,Nie nic z tego rozumiał.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5906,-36.75,-37.75,6,6,Nic z tego nie wyszło.,Nie nic z tego wyszło.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5909,-36.0,-41.5,7,6,Niczego mi nie oszczędzono.,Nie niczego mi oszczędzono.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5921,-71.5,-77.0,18,18,"Nie był nigdy na polowaniu, a całą sympatię rezerwował dla zwierzyny.","Był nigdy nie na polowaniu, a całą sympatię rezerwował dla zwierzyny.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5934,-60.75,-72.5,12,12,"Nie były nigdy wydawane, przechowywaliśmy je w archiwum rodzinnym.","Były nie nigdy wydawane, przechowywaliśmy je w archiwum rodzinnym.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5941,-36.75,-51.0,7,7,- Nie będzie to nic kosztowało.,- Będzie nie to nic kosztowało.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,5968,-51.25,-54.5,10,10,"Nie chciałem być niczym, nawet anarchistą.","Chciałem nie być niczym, nawet anarchistą.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6085,-39.25,-52.0,9,9,Nie ma ona już nic do dodania.,Ma nie ona już nic do dodania.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6193,-40.0,-47.25,8,8,"Nie mówił nic, a ona zrozumiała.","Mówił nie nic, a ona zrozumiała.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6218,-31.5,-53.25,6,7,Nie odzywa się nikt.,Odzywa nie się nikt.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6314,-37.75,-51.5,7,7,Nie rozumiałem nawet nic.,Rozumiałem nie nawet nic.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6322,-32.25,-47.75,6,8,Nie rzekła nic na to.,Rzekła nic nie na to.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6323,-31.25,-49.75,6,7,Nie różnią się one niczym.,Różnią nie się one niczym.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6394,-61.5,-67.5,11,12,Nie uważał siebie nigdy za lepszego od obu tych kolegów.,Uważał nie siebie nigdy za lepszego od obu tych kolegów.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6409,-38.25,-51.0,6,6,Nie widzi już nic dalej.,Widzi nie już nic dalej.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6430,-37.0,-41.5,9,9,– nie wiem o żadnym.,– Wiem nie o żadnym.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6490,-46.25,-55.0,10,10,"Nie zajedziesz nigdy, nie odwiedzisz.","Zajedziesz nie nigdy, nie odwiedzisz.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6537,-26.25,-41.5,5,5,Nie zrobiono nic.,Zrobiono nie nic.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6678,-37.25,-55.75,8,8,"Niestety, nikt nie widział złodziei.","Niestety, nikt widział nie złodziei.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6715,-43.0,-44.75,6,6,Nigdy by go nie zmienił.,Nie nigdy by go zmienił.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6716,-48.5,-60.25,12,12,"Nigdy bym nie pomyślał, że spotkam tu kiedyś pana.","Nie nigdy bym pomyślał, że spotkam tu kiedyś pana.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6717,-58.75,-69.0,13,13,"Nigdy jednak nie sprecyzował, jakie zmiany planuje w Rosji.","Nie nigdy jednak sprecyzował, jakie zmiany planuje w Rosji.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6719,-39.0,-49.25,9,9,Nigdy nie była tak ordynarna!,Nie nigdy była tak ordynarna!,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6720,-44.75,-50.25,9,9,Nigdy nie było tak wielkie i tak wspaniałe.,Nie nigdy było tak wielkie i tak wspaniałe.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6721,-38.0,-47.5,9,9,Nigdy nie mieszkałem w żadnym schronisku.,Nigdy mieszkałem nie w żadnym schronisku.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6722,-38.5,-58.25,8,8,Nigdy nie starał się być odważnym.,Nigdy starał nie się być odważnym.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6723,-38.0,-47.25,7,7,Nigdy nie umiał być konsekwentny.,Nigdy umiał być nie konsekwentny.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6724,-43.0,-56.25,11,11,"Nigdy nie wiem, czy mam wstać, czy siedzieć.","Nie nigdy wiem, czy mam wstać, czy siedzieć.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6725,-47.25,-54.75,10,10,Nigdy nie wykroczył poza zasady wiary chrześcijańskiej.,Nigdy wykroczył nie poza zasady wiary chrześcijańskiej.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6726,-42.25,-55.75,7,7,Nigdy nie wystąpił w reprezentacji Rumunii.,Nigdy wystąpił nie w reprezentacji Rumunii.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6727,-84.5,-97.5,15,15,"Nigdy nie zostanie rusałką ta, która pokalała swój wianek.","Nigdy zostanie nie rusałką ta, która pokalała swój wianek.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6728,-24.875,-39.0,5,5,Nigdy się nie bał.,Nie nigdy się bał.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6729,-28.625,-43.0,6,6,Nigdy się nie rozumieli.,Nie nigdy się rozumieli.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6730,-36.25,-47.25,7,7,Nigdy tego nie jadłam!,Nie nigdy tego jadłam!,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6732,-45.5,-55.25,10,10,- Nigdy wcześniej pan się z nim nie spotkał?,- Nie nigdy wcześniej pan się z nim spotkał?,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6733,-73.0,-86.5,17,17,"Nigdy wcześniej w tak wielkiej imprezie sportowej, i tak prestiżowej, nie startowaliśmy.","Nie nigdy wcześniej w tak wielkiej imprezie sportowej, i tak prestiżowej, startowaliśmy.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6734,-58.25,-64.5,9,9,- Nigdy zapalniczkami nie handlowałem.,- Nie nigdy zapalniczkami handlowałem.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6736,-30.125,-40.25,6,5,Nikogo nie naśladuje.,Nie nikogo naśladuje.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6737,-28.375,-39.25,6,5,Nikogo nie odnaleziono.,Nie nikogo odnaleziono.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6738,-38.5,-46.5,7,6,Nikogo nie werbowałam.,Nie nikogo werbowałam.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6739,-30.25,-41.5,6,5,Nikogo nie zmuszamy.,Nie nikogo zmuszamy.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6741,-30.375,-40.0,10,9,– Nikomu nie ufam.,– Nie nikomu ufam.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6742,-32.5,-43.25,7,7,Nikt by tego nie wytrzymał.,Nie nikt by tego wytrzymał.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6743,-67.5,-81.5,15,15,"Nikt dziś na świecie nie wie, że Olgierd zna Małgorzatę.","Nie nikt dziś na świecie wie, że Olgierd zna Małgorzatę.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6744,-32.5,-47.5,7,7,Nikt go tu nie zapraszał!,Nie nikt go tu zapraszał!,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6745,-31.75,-47.0,6,6,- Nikt już nie tańczy.,- Nie nikt już tańczy.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6746,-45.0,-67.0,10,10,Nikt już po nim nie popełni takiego błędu.,Nikt już po nim popełni takiego nie błędu.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6747,-76.5,-82.0,20,20,"Nikt mnie raczej nie bierze za jajcarza, z którym można sobie pożartować, prawda?","Nikt mnie raczej bierze nie za jajcarza, z którym można sobie pożartować, prawda?",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6748,-51.75,-61.5,10,10,"Nikt niczego nie wybiera, coś wybiera za nas.","Nie nikt niczego wybiera, coś wybiera za nas.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6749,-30.75,-41.75,5,5,Nikt nie bił?,Nie nikt bił?,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6750,-41.0,-62.75,11,11,"Nikt nie domyśla się, co tkwi w środku.","Nikt domyśla nie się, co tkwi w środku.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6751,-24.25,-39.0,5,5,Nikt nie jest doskonały.,Nie nikt jest doskonały.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6752,-48.0,-61.75,9,9,Nikt nie lubi spowiadać się u niego.,Nie nikt lubi spowiadać się u niego.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6753,-23.125,-38.25,4,4,Nikt nie pytał.,Nie nikt pytał.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6754,-24.25,-38.75,4,4,Nikt nie słuchał.,Nie nikt słuchał.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6755,-41.25,-55.0,9,9,Nikt nie uwierzyłby w powodzenie...,Nikt uwierzyłby nie w powodzenie...,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6756,-40.5,-55.75,12,12,"Nikt nie wie, jak będzie wyglądać jego życie po życiu.","Nie nikt wie, jak będzie wyglądać jego życie po życiu.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6757,-30.5,-46.25,6,6,Nikt nie zamierzał ustąpić.,Nie nikt zamierzał ustąpić.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6759,-30.5,-46.75,6,6,Nikt nie śmiał zadać pytania.,Nie nikt śmiał zadać pytania.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6760,-25.125,-41.75,6,6,Nikt o nic nie pytał.,Nie nikt o nic pytał.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6761,-40.75,-53.5,8,8,Nikt poza bratem i ojcem nie wiedział.,Nie nikt poza bratem i ojcem wiedział.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6762,-73.5,-87.0,16,16,"Nikt się nie lituje, nie pieści z przyjeżdżającymi na zarobek.","Nie nikt się lituje, nie pieści z przyjeżdżającymi na zarobek.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6763,-20.75,-38.5,5,5,Nikt się nie odezwał.,Nie nikt się odezwał.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6764,-56.75,-67.5,12,12,"- Nikt się nie rozłazi, panie kapralu!","- Nikt się rozłazi, nie panie kapralu!",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6765,-25.625,-40.25,5,5,Nikt się nie zgłasza.,Nie nikt się zgłasza.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6766,-30.75,-40.5,6,6,Nikt tam nie zagląda.,Nie nikt tam zagląda.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6768,-41.5,-54.25,12,12,"Nikt tu nie krzyczał, nikt nie wzywał ratunku.","Nie nikt tu krzyczał, nikt nie wzywał ratunku.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6769,-58.25,-74.5,13,13,"Nikt w klubie nie ukrywał jednak, że to sytuacja tymczasowa.","Nie nikt w klubie ukrywał jednak, że to sytuacja tymczasowa.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6770,-51.0,-64.5,9,9,Nikt wcześniej nie wyszedł do protestujących pielęgniarek.,Nikt wcześniej wyszedł nie do protestujących pielęgniarek.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6771,-44.75,-59.0,11,11,Nikt z ludzi nie ucierpiał podczas wichury.,Nikt z ludzi ucierpiał nie podczas wichury.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6772,-63.25,-83.5,15,15,Nikt z rodziny nie odwiedził jej w czasie choroby ani nie zapytał o pogrzeb.,Nikt z rodziny odwiedził nie jej w czasie choroby ani nie zapytał o pogrzeb.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6788,-38.25,-62.5,10,10,"No dobrze, dobrze, już nic nie mówię.","Nie no dobrze, dobrze, już nic mówię.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6807,-31.125,-43.0,6,6,no nic się nie stało.,Nie no nic się stało.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6898,-67.5,-76.5,11,11,O doktorze Mylo chyba nikt dziś nie pamięta.,Nie o doktorze Mylo chyba nikt dziś pamięta.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,6927,-64.0,-73.0,9,9,O treści ich tekstów nic zresztą nie wiem.,Nie o treści ich tekstów nic zresztą wiem.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,7032,-36.25,-53.25,7,7,Oczywiście nikt nie pójdzie do pracy.,Oczywiście nikt pójdzie nie do pracy.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,7296,-90.5,-101.5,17,17,"- On nigdy nie zjedzie chłopu z drogi, choćby był w próżni.","- On nigdy zjedzie nie chłopu z drogi, choćby był w próżni.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,7417,-46.25,-58.5,11,11,"Osobiście nigdy nie żałowałem, iż zostałem historykiem.","Nie osobiście nigdy żałowałem, iż zostałem historykiem.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,7700,-40.75,-51.0,7,6,Państwu to nic nie mówi?,Nie państwu to nic mówi?,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,7708,-46.5,-57.5,11,11,Pestka nigdy dotąd nie pytała o takie rzeczy.,Pestka nigdy dotąd pytała nie o takie rzeczy.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,8107,-52.0,-66.0,13,13,Pograć sobie od czasu do czasu nikomu nie zaszkodzi.,Nie pograć sobie od czasu do czasu nikomu zaszkodzi.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,8215,-44.25,-59.0,7,7,Polski lud w nic nie wierzy.,Nie polski lud w nic wierzy.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,8541,-41.75,-53.5,7,7,Poza bandytami nikt nie zginął.,Nie poza bandytami nikt zginął.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,8779,-43.75,-56.5,9,9,Przecież nikt ich z partii nie wyrzucił.,Nie przecież nikt ich z partii wyrzucił.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,8979,-39.5,-51.0,9,9,- Przy tobie niczego się nie lękam.,- Nie przy tobie niczego się lękam.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,9848,-58.0,-83.0,13,13,Stanisław Mróz prawie nigdy nie rozstawał się z dudami.,Stanisław Mróz prawie nigdy rozstawał nie się z dudami.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,9955,-51.0,-55.0,7,7,Struś nic nie szczerzy.,Nie struś nic szczerzy.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,10140,-42.25,-50.0,8,6,Sąsiadów nikt sobie nie wybiera.,Nie sąsiadów nikt sobie wybiera.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,10313,-37.25,-46.75,7,6,Takiego go nigdy nie widziałem.,Nie takiego go nigdy widziałem.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,10477,-45.0,-56.5,9,9,Teraz nie mam nikogo innego na jego miejsce.,Teraz mam nikogo innego nie na jego miejsce.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,10488,-57.0,-66.0,10,10,Teraz podwyżce nic już nie stało na przeszkodzie.,Teraz podwyżce nic już stało nie na przeszkodzie.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,10671,-41.75,-46.0,6,6,to nam nic nie daje.,Nie to nam nic daje.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,10682,-34.25,-44.25,6,6,To niczemu nie służy.,Nie to niczemu służy.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,10791,-40.0,-47.75,7,7,- Tobie nic takiego nie grozi.,- Nie tobie nic takiego grozi.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,11481,-61.5,-73.0,15,15,"W kłamstwie czy w prawdzie, nie znam nic lepszego niż życie.","Nie w kłamstwie czy w prawdzie, znam nic lepszego niż życie.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,11522,-40.25,-46.5,9,9,- W niczym się nie orientuję.,- Nie w niczym się orientuję.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,11602,-29.25,-40.0,6,6,W Polsce nikt nie wie.,Nie w Polsce nikt wie.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,11672,-46.5,-54.25,9,9,W takich warunkach niczego dobrego nie napiszę.,Nie w takich warunkach niczego dobrego napiszę.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,12041,-36.5,-51.25,8,8,Wiele zbrodni nigdy nie zostało ujawnionych.,Nie wiele zbrodni nigdy zostało ujawnionych.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,12425,-34.0,-44.5,7,7,Wtedy nikt nas nie zauważy.,Nie wtedy nikt nas zauważy.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,12831,-60.25,-61.75,11,11,- Z tą Martą też nic dobrego nie wyjdzie.,- Nie z tą Martą też nic dobrego wyjdzie.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,12881,-38.75,-43.5,7,7,- Za nic nie poszłabym.,- Nie za nic poszłabym.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,12882,-54.0,-64.5,10,10,Za nic nie zrobię z siebie pajaca.,Za nic zrobię nie z siebie pajaca.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,13000,-82.0,-97.0,17,17,Zakaz nic nie mówi o tasakach lub półmetrowych nożach kuchennych...,Zakaz nic mówi nie o tasakach lub półmetrowych nożach kuchennych...,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,13516,-62.25,-75.5,11,11,Zresztą nazwa ta nigdy nie funkcjonowała na terenach górskich.,Zresztą nazwa ta nigdy funkcjonowała nie na terenach górskich.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,13701,-33.0,-43.0,8,8,- Żaden z nich nie zachorował.,- Nie żaden z nich zachorował.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,13702,-28.0,-37.75,5,5,Żadna się nie odezwała.,Nie żadna się odezwała.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,13704,-41.75,-70.0,11,11,Żadna ze stron procesu nie odwoływała się od wyroku.,Żadna ze stron procesu odwoływała nie się od wyroku.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,13705,-33.0,-39.5,6,5,Żadne nie wiedziało.,Nie żadne wiedziało.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-train.conllu,Bielik-1.5B-v3,13749,-51.75,-61.0,12,11,"Żołnierz nigdy nie wie, kiedy je po raz ostatni.","Nie żołnierz nigdy wie, kiedy je po raz ostatni.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,13981,-38.75,-51.25,8,8,- Czy pani to nic nie mówi?,- Nie czy pani to nic mówi?,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,14168,-64.0,-83.5,15,15,"Ireneusz Migdał nigdy nie myślał, że będzie pracował przy zmarłych.","Nie Ireneusz Migdał nigdy myślał, że będzie pracował przy zmarłych.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,14181,-36.5,-38.75,6,6,Ja nic nie robiłam.,Nie ja nic robiłam.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,14182,-37.0,-38.5,7,7,Ja nic o tym nie wiem.,Nie ja nic o tym wiem.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,14333,-75.5,-104.5,15,15,Lecz nikt nie kwapił się zagadać do syna Państwa Środka.,Lecz nikt kwapił nie się zagadać do syna Państwa Środka.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,14513,-34.0,-41.25,6,6,Nic nie dopowiedziała.,Nie nic dopowiedziała.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,14514,-35.0,-40.75,5,5,Nic nie pojmował.,Nie nic pojmował.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,14515,-30.125,-36.75,4,4,Nic nie rozumiem!,Nie nic rozumiem!,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,14516,-36.0,-45.25,5,5,Nic nie słabło.,Nie nic słabło.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,14517,-26.25,-36.0,5,4,Niczego nie czuję.,Nie niczego czuję.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,14518,-35.25,-40.75,6,5,Niczego nie zamknie.,Nie niczego zamknie.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,14591,-61.25,-65.5,9,9,Nie wytropiła nigdzie wroga na oko.,Wytropiła nigdzie nie wroga na oko.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,14595,-31.0,-42.5,6,7,- Nie zauważyłem nic takiego.,- Zauważyłem nie nic takiego.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,14602,-50.25,-69.5,12,12,– Niech już tylko pan nic nie opowiada.,– Nie niech już tylko pan nic opowiada.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,14621,-65.0,-74.5,11,11,Nigdy by mężowi coś takiego nie przyszło do głowy!,Nigdy by mężowi coś takiego przyszło nie do głowy!,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,14622,-33.25,-57.75,7,7,Nigdy nie cieszył się zaufaniem.,Nigdy cieszył nie się zaufaniem.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,14624,-22.875,-36.75,5,4,Nikogo nie było.,Nie nikogo było.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,14625,-27.125,-41.0,6,6,Nikt mu nie przeszkadzał.,Nie nikt mu przeszkadzał.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,14626,-47.75,-61.0,14,14,"Nikt nas nie zmusi, abyśmy w nim partycypowali.","Nie nikt nas zmusi, abyśmy w nim partycypowali.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,14628,-26.125,-40.25,4,4,Nikt nie otworzył.,Nie nikt otworzył.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,14860,-50.25,-61.0,9,9,Przecież szczeniakowi nikt się nie tłumaczy.,Nie przecież szczeniakowi nikt się tłumaczy.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,15036,-76.5,-89.0,17,16,"Słabo wyszkolone, źle wyposażone, chorowite nie obroni przed nikim.","Nie słabo wyszkolone, źle wyposażone, chorowite obroni przed nikim.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,15112,-27.125,-52.5,7,7,To nie ma nic do rzeczy.,To ma nic nie do rzeczy.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,15240,-69.5,-83.5,13,13,"W pięciu sklepach nic nie znaleziono, przeszukiwania pozostałych trwają.","Nie w pięciu sklepach nic znaleziono, przeszukiwania pozostałych trwają.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,15366,-53.5,-59.75,11,11,"Wyrok, który zapadł, nie zadowolił chyba nikogo.","Nie wyrok, który zapadł, zadowolił chyba nikogo.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,15412,-63.75,-76.0,16,16,"Za pierwszym nic nie widziałam, bo zalałam się łzami już na samym początku.","Nie za pierwszym nic widziałam, bo zalałam się łzami już na samym początku.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,15505,-54.75,-72.0,11,11,Żaden z rozmówców gazety nie podzielił zdania Lema.,Żaden z rozmówców gazety podzielił nie zdania Lema.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-dev.conllu,Bielik-1.5B-v3,15506,-43.75,-51.0,7,7,Żadna teoria nic tu nie wyjaśni.,Nie żadna teoria nic tu wyjaśni.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-test.conllu,Bielik-1.5B-v3,15581,-41.75,-51.0,6,6,Ale nigdy już nie przyszedł.,Nie ale nigdy już przyszedł.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-test.conllu,Bielik-1.5B-v3,15755,-68.0,-70.5,12,12,"Czy nigdy twoje wody nie opadną, nie wyschną?","Nie czy nigdy twoje wody opadną, nie wyschną?",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-test.conllu,Bielik-1.5B-v3,15807,-66.0,-85.5,17,17,"Dlatego nigdy się ich nie kąpie, bo mogą się przeziębić i zginąć.","Nie dlatego nigdy się ich kąpie, bo mogą się przeziębić i zginąć.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-test.conllu,Bielik-1.5B-v3,15850,-43.0,-49.0,7,7,Dzisiaj nie będę już pytał nikogo.,Nie dzisiaj będę już pytał nikogo.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-test.conllu,Bielik-1.5B-v3,15924,-56.5,-61.75,12,12,– i już nas nikt nie przeskoczył..,– Nie i już nas nikt przeskoczył..,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-test.conllu,Bielik-1.5B-v3,15931,-48.75,-59.25,11,11,I nigdy więcej niczego na ten temat nie usłyszeliśmy.,Nie i nigdy więcej niczego na ten temat usłyszeliśmy.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-test.conllu,Bielik-1.5B-v3,15972,-38.0,-41.25,5,5,Ja nic nie robię?,Nie ja nic robię?,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-test.conllu,Bielik-1.5B-v3,15973,-49.5,-53.25,9,9,"- Ja nic nie słyszę, nie rozumiem.","- Nie ja nic słyszę, nie rozumiem.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-test.conllu,Bielik-1.5B-v3,16203,-38.5,-44.75,7,7,Myśmy nikomu nie zagrażali.,Nie myśmy nikomu zagrażali.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-test.conllu,Bielik-1.5B-v3,16232,-52.5,-57.75,8,8,Na siłę nikogo zatrzymywać nie będziemy.,Nie na siłę nikogo zatrzymywać będziemy.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-test.conllu,Bielik-1.5B-v3,16274,-47.5,-52.0,7,7,Nic nie pomaga psikanie.,Nic pomaga nie psikanie.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-test.conllu,Bielik-1.5B-v3,16275,-42.75,-54.75,6,6,Nic nie robi cały dzień.,Nic robi cały nie dzień.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-test.conllu,Bielik-1.5B-v3,16276,-37.25,-41.0,5,5,- Nic nie wolę.,- Nie nic wolę.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-test.conllu,Bielik-1.5B-v3,16326,-32.75,-34.0,6,5,- Nie widział pan nikogo?,- Widział pan nikogo?,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-test.conllu,Bielik-1.5B-v3,16363,-78.0,-85.5,24,24,"Nigdy nie przestajemy o Nim mówić, aby Jego imię rozbrzmiewało aż po krańce świata, na wieki wieków.","Nie nigdy przestajemy o Nim mówić, aby Jego imię rozbrzmiewało aż po krańce świata, na wieki wieków.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-test.conllu,Bielik-1.5B-v3,16365,-79.0,-90.0,16,16,"Nigdy też nie dopuściła, żeby pracownik socjalny mógł z Wandą porozmawiać.","Nie nigdy też dopuściła, żeby pracownik socjalny mógł z Wandą porozmawiać.",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-test.conllu,Bielik-1.5B-v3,16366,-26.0,-43.0,7,6,Nikomu nic się nie stało.,Nie nikomu nic się stało.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-test.conllu,Bielik-1.5B-v3,16367,-48.25,-63.75,10,10,Nikt nie powinien wzrastać w takiej atmosferze.,Nie nikt powinien wzrastać w takiej atmosferze.,negative_concord_pairs - _nie_ moved
+pl_lfg-ud-test.conllu,Bielik-1.5B-v3,16954,-59.75,-79.0,20,20,"“W domu nie zdarzyło się nic, co mogłoby mnie przestraszyć...”","“W domu zdarzyło nie się nic, co mogłoby mnie przestraszyć...”",negative_concord_pairs - _nie_ moved
+pl_lfg-ud-test.conllu,Bielik-1.5B-v3,17238,-36.75,-46.75,7,7,Żadna z nich nic nie mówiła.,Nie żadna z nich nic mówiła.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,18878,-30.25,-36.0,4,4,Nic nie widać.,Nie nic widać.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,18921,-104.5,-108.0,20,20,"Nic nie wynika z faktu dosłownego ożywiania tekstu, skoro papier jest jego ostatnim powiernikiem.","Nic wynika nie z faktu dosłownego ożywiania tekstu, skoro papier jest jego ostatnim powiernikiem.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,19027,-52.0,-60.25,10,10,A pan nigdy się z nimi nie zetknął?,Nie a pan nigdy się z nimi zetknął?,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,19187,-30.125,-40.25,6,5,Nikogo nie naśladuje.,Nie nikogo naśladuje.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,19270,-52.0,-67.5,9,9,Nigdy nie budował fantastycznych hipotez.,Nigdy budował fantastycznych nie hipotez.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,19307,-41.0,-62.75,11,11,"Nikt nie domyśla się, co tkwi w środku.","Nikt domyśla nie się, co tkwi w środku.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,19309,-58.25,-83.0,13,13,Stanisław Mróz prawie nigdy nie rozstawał się z dudami.,Stanisław Mróz prawie nigdy rozstawał nie się z dudami.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,19313,-68.0,-83.5,16,16,"- Jakby kładli śnieg z dołu do góry, nic by się nie stało.","- Nie jakby kładli śnieg z dołu do góry, nic by się stało.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,19314,-63.25,-77.0,11,11,Zresztą nazwa ta nigdy nie funkcjonowała na terenach górskich.,Zresztą nazwa ta nigdy funkcjonowała nie na terenach górskich.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,19337,-60.25,-64.5,12,12,"Jej nikt nie podskoczy, nawet w Babilonie.","Nie jej nikt podskoczy, nawet w Babilonie.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,19368,-27.0,-41.5,5,5,Nie zrobiono nic.,Zrobiono nie nic.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,19515,-34.0,-40.75,6,5,Żadne nie wiedziało.,Nie żadne wiedziało.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,19588,-30.75,-41.75,5,5,Nikt nie bił?,Nie nikt bił?,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,19594,-46.0,-58.0,9,9,Teraz nie mam nikogo innego na jego miejsce.,Teraz mam nikogo innego nie na jego miejsce.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,19685,-37.75,-56.25,8,8,"Niestety, nikt nie widział złodziei.","Niestety, nikt widział nie złodziei.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,19767,-28.375,-39.25,6,5,Nikogo nie odnaleziono.,Nie nikogo odnaleziono.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,19955,-56.0,-70.0,9,9,Janka nic nie odpowiada i zamyka drzwi.,Nie Janka nic odpowiada i zamyka drzwi.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,19978,-41.0,-46.75,9,9,- W niczym się nie orientuję.,- Nie w niczym się orientuję.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,20050,-39.5,-44.5,7,7,- Za nic nie poszłabym.,- Nie za nic poszłabym.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,20185,-62.0,-74.5,15,15,"W kłamstwie czy w prawdzie, nie znam nic lepszego niż życie.","Nie w kłamstwie czy w prawdzie, znam nic lepszego niż życie.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,20297,-38.25,-50.0,7,7,- Grzeczność nic nie kosztuje.,- Nie grzeczność nic kosztuje.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,20305,-31.75,-45.5,8,8,- Mnie już nic nie zdziwi.,- Nie mnie już nic zdziwi.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,20353,-76.5,-82.0,20,20,"Nikt mnie raczej nie bierze za jajcarza, z którym można sobie pożartować, prawda?","Nikt mnie raczej bierze nie za jajcarza, z którym można sobie pożartować, prawda?",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,20548,-41.25,-55.0,9,9,Nikt nie uwierzyłby w powodzenie...,Nikt uwierzyłby nie w powodzenie...,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,20571,-32.0,-41.75,6,6,Nikt tam nie zagląda.,Nie nikt tam zagląda.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,20750,-47.25,-59.75,11,11,"Osobiście nigdy nie żałowałem, iż zostałem historykiem.","Nie osobiście nigdy żałowałem, iż zostałem historykiem.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,20779,-38.25,-46.5,6,6,- Nic nie zeznaję.,- Nie nic zeznaję.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,20790,-55.25,-64.0,10,10,Basia nie dostała dziś nic na targu.,Basia dostała dziś nic nie na targu.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,20913,-75.0,-88.5,16,16,"Nikt się nie lituje, nie pieści z przyjeżdżającymi na zarobek.","Nie nikt się lituje, nie pieści z przyjeżdżającymi na zarobek.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,21007,-42.5,-56.25,7,7,Nigdy nie wystąpił w reprezentacji Rumunii.,Nigdy wystąpił nie w reprezentacji Rumunii.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,21035,-25.0,-39.0,5,5,Nigdy się nie bał.,Nie nigdy się bał.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,21325,-66.0,-72.0,13,13,"Jej mąż nigdzie nie pracował, ale nie mieli materialnych kłopotów.","Nie jej mąż nigdzie pracował, ale nie mieli materialnych kłopotów.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,21335,-26.625,-43.25,6,6,Nikt o nic nie pytał.,Nie nikt o nic pytał.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,21445,-32.75,-47.25,7,7,Nikt go tu nie zapraszał!,Nie nikt go tu zapraszał!,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,21473,-35.25,-45.75,7,7,Wtedy nikt nas nie zauważy.,Nie wtedy nikt nas zauważy.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,21560,-60.0,-70.0,13,13,"Nigdy jednak nie sprecyzował, jakie zmiany planuje w Rosji.","Nie nigdy jednak sprecyzował, jakie zmiany planuje w Rosji.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,21592,-143.0,-156.0,36,36,"Nie byłoby w tym nic nadzwyczajnego, gdyby nie fakt, że w Polsce zrobiła Glavani niesłychaną karierę, kończąc jako arystokratka i pani na legendarnej Sofiówce.","Byłoby nie w tym nic nadzwyczajnego, gdyby nie fakt, że w Polsce zrobiła Glavani niesłychaną karierę, kończąc jako arystokratka i pani na legendarnej Sofiówce.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,21621,-26.625,-41.5,5,5,Nikt się nie zgłasza.,Nie nikt się zgłasza.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,21818,-49.5,-62.25,12,12,To chyba w ogóle nie miało nic wspólnego z odwagą.,Nie to chyba w ogóle miało nic wspólnego z odwagą.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,21847,-131.0,-137.0,27,27,"- Pana nigdy dobudzić się nie można; skarży się pan, że przeszkadzamy panu rozmowami, a potem pretensje.","- Nie pana nigdy dobudzić się można; skarży się pan, że przeszkadzamy panu rozmowami, a potem pretensje.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,21864,-56.25,-83.5,16,16,"Nigdy nie ośmieliłbym się powiedzieć jej prosto w oczy, że jest chora.","Nigdy ośmieliłbym nie się powiedzieć jej prosto w oczy, że jest chora.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,22627,-89.5,-111.5,24,24,"Nikt nigdy nie podważał jego przywództwa, polecenia wodza traktowano jak rozkazy, od których nie ma odwołania.","Nikt nigdy podważał jego nie przywództwa, polecenia wodza traktowano jak rozkazy, od których nie ma odwołania.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,22810,-79.5,-88.0,20,20,"Nigdy nie zauważyłem, by padał na mnie jakiś cień, bym pozostawał w czyimś cieniu.","Nie nigdy zauważyłem, by padał na mnie jakiś cień, bym pozostawał w czyimś cieniu.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,23312,-78.5,-85.0,18,18,"O tym szefostwo nigdy się nie dowie, już on się o to postara.","Nie o tym szefostwo nigdy się dowie, już on się o to postara.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,23341,-80.5,-90.0,17,17,"Nie mówił nic, pozwalając biernie przenosić się, układać, okrywać.","Mówił nie nic, pozwalając biernie przenosić się, układać, okrywać.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,23673,-92.5,-107.5,24,24,Żaden z uczestników nie odszedł jednak w piątek bez nagrody - tuż po występie mógł sobie wybrać drobny upominek.,Żaden z uczestników odszedł jednak nie w piątek bez nagrody - tuż po występie mógł sobie wybrać drobny upominek.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,23849,-79.0,-90.5,22,23,"Nie zapominajmy nigdy o śmierci i o wieczności, - tak jak nam to doradza Pismo święte.","Zapominajmy nigdy nie o śmierci i o wieczności, - tak jak nam to doradza Pismo święte.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,23991,-237.0,-255.0,59,59,"W podejmowaniu ""motywów preegzystencji, metempsychozy, wizji, halucynacji, podwójnego wzroku, rozdwojenia osobowości, jak również w sztuce wywoływania najbardziej dreszczowych nastrojów nikt dotąd nie przewyższył"" romantyka amerykańskiego Edgara Poe.","W podejmowaniu ""motywów preegzystencji, metempsychozy, wizji, halucynacji, podwójnego wzroku, rozdwojenia osobowości, jak również w sztuce wywoływania najbardziej dreszczowych nastrojów nikt dotąd przewyższył"" nie romantyka amerykańskiego Edgara Poe.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,24035,-139.0,-162.0,43,44,"Nie oddającym czci żadnemu z istniejących bogów, ale i nie marnującym swej energii na udowadnianie, że tak naprawdę boga nie ma, zaś wszystkie religie to pic na wodę i fotomontaż.","Oddającym nie czci żadnemu z istniejących bogów, ale i nie marnującym swej energii na udowadnianie, że tak naprawdę boga nie ma, zaś wszystkie religie to pic na wodę i fotomontaż.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,24059,-79.0,-91.0,19,19,Jak mam porządek w szafie to nic nie znajdę (dlatego zawsze mam bałagan),Nie jak mam porządek w szafie to nic znajdę (dlatego zawsze mam bałagan),negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,24581,-64.0,-85.5,10,10,Beata nigdy nie zobaczyła swojego wydrukowanego Aniołka.,Beata nigdy zobaczyła swojego wydrukowanego nie Aniołka.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,24750,-25.375,-37.75,5,5,Nikt nic nie wie.,Nie nikt nic wie.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,25006,-101.5,-112.0,23,23,"Projekt uchwały nie ma nic wspólnego z opracowaniem przyszłościowego, spójnego systemu cen, kierowanego przez mechanizmy ekonomiczne.","Nie projekt uchwały ma nic wspólnego z opracowaniem przyszłościowego, spójnego systemu cen, kierowanego przez mechanizmy ekonomiczne.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,25052,-98.5,-117.5,20,20,Ale za to w domu nigdy nie pracował: był to czas przeznaczony dla rodziny i na wypoczynek.,Ale za to w domu nigdy pracował: był to nie czas przeznaczony dla rodziny i na wypoczynek.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,25143,-47.25,-49.5,9,9,"Pan nic nie widzi, nic nie wie.","Nie pan nic widzi, nic nie wie.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,25235,-50.75,-64.0,11,11,Obecny minister finansów oczywiście nic nie robił w tej sprawie.,Obecny minister finansów oczywiście nic robił nie w tej sprawie.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,25378,-69.5,-76.5,18,18,"– Do dzisiaj, przez prawie półtora roku, nie występowaliśmy o nic.","– Nie do dzisiaj, przez prawie półtora roku, występowaliśmy o nic.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,25387,-113.5,-144.0,29,29,"Kiedy rysuje, odlewa wielkie postaci w brązie i tworzy delikatne maski z żywicy, nigdy nie zatrzymuje się na jednym egzemplarzu.","Kiedy rysuje, odlewa wielkie postaci w brązie i tworzy delikatne maski z żywicy, nigdy zatrzymuje nie się na jednym egzemplarzu.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,25866,-55.0,-68.5,16,16,"Nigdy nie przypuszczał, że jest aż do tego stopnia nędzny i słaby.","Nie nigdy przypuszczał, że jest aż do tego stopnia nędzny i słaby.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,25916,-115.0,-129.0,27,28,"Otóż Clintonowi nigdy nie zarzucono, że ma brata przyrodniego, którego niepodobna zaliczyć do budzących szacunek obywateli.","Nie otóż Clintonowi nigdy zarzucono, że ma brata przyrodniego, którego niepodobna zaliczyć do budzących szacunek obywateli.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,26336,-75.0,-91.5,12,12,Nic tak nie integruje jak wzajemne zabiegi kosmetyczne.,Nic tak integruje jak wzajemne nie zabiegi kosmetyczne.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,26558,-95.0,-113.5,22,22,"Żaden z nich nie interesuje jednak badaczy tak, jak jeden z popularniejszych składników szmaragdu - tlen.","Żaden z nich interesuje jednak nie badaczy tak, jak jeden z popularniejszych składników szmaragdu - tlen.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,26621,-33.75,-49.5,7,8,Nie stanie się nam nic złego.,Stanie nie się nam nic złego.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,26796,-68.0,-80.0,15,15,"Nie znam żadnego, ukazują się skądś i znikają dokądś.","Znam nie żadnego, ukazują się skądś i znikają dokądś.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,27165,-68.0,-84.5,14,14,Tak nieprawdopodobnego przebiegu finału piłkarskich mistrzostw Europy nie spodziewał się raczej nikt.,Tak nieprawdopodobnego przebiegu finału piłkarskich mistrzostw Europy spodziewał nie się raczej nikt.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,27361,-134.0,-147.0,38,38,"Dlaczego nikt nie przypomni Wałęsie, że 5 lat temu, kiedy kontrkandydatem był S. Tymiński, wybrano jego - Wałęsę - jako tzw. mniejsze zło.","Nie dlaczego nikt przypomni Wałęsie, że 5 lat temu, kiedy kontrkandydatem był S. Tymiński, wybrano jego - Wałęsę - jako tzw. mniejsze zło.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,27761,-32.5,-39.5,5,5,- Nic nie muszę.,- Nie nic muszę.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,28140,-67.0,-78.0,14,13,"Oskarżony nie ma w całej Francji nikogo z rodziny, jest sam.","Nie oskarżony ma w całej Francji nikogo z rodziny, jest sam.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,28641,-94.0,-99.5,19,19,"Nic nie powstaje od nowa, wszystko natomiast wynika z łańcucha powiązań wszerz i w głąb.","Nic powstaje nie od nowa, wszystko natomiast wynika z łańcucha powiązań wszerz i w głąb.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,28689,-53.75,-68.0,15,15,"Nikt nie powinien mieć za złe autorowi, że mówi, co myśli.","Nie nikt powinien mieć za złe autorowi, że mówi, co myśli.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,28767,-26.125,-43.5,7,6,Nikomu nic się nie stało.,Nie nikomu nic się stało.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,28854,-90.0,-101.0,17,17,Tacy obserwatorzy na pewno nie wnoszą nic do naszej pracy pełnej poświęcenia.,Tacy obserwatorzy na pewno wnoszą nic nie do naszej pracy pełnej poświęcenia.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,29062,-83.0,-98.5,19,19,"Gdyby wiedział, nigdy, przenigdy by się to nie zdarzyło, bezwzględnie przyrzeka poprawę.","Nie gdyby wiedział, nigdy, przenigdy by się to zdarzyło, bezwzględnie przyrzeka poprawę.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,29064,-84.5,-106.5,17,17,Jednak za pomocą ciała eterycznego nigdy nie uda Ci się całkowicie przenieść poprzez przestrzeń.,Jednak za pomocą ciała eterycznego nigdy uda nie Ci się całkowicie przenieść poprzez przestrzeń.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,29138,-114.0,-126.5,23,23,"I nigdzie nie natrafiłem na ślad, że Stroop w rozmowach ze mną kłamał czy zbyt podbarwiał.","I nigdzie natrafiłem nie na ślad, że Stroop w rozmowach ze mną kłamał czy zbyt podbarwiał.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,29324,-121.0,-136.0,37,37,"Po drugie: nie mam nic przeciwko informowaniu o torturach stosowanych przez UPA, pod warunkiem, że ktoś to przyzwoicie opracuje i poda z zachowaniem neutralnego punktu widzenia.","Po drugie: mam nic nie przeciwko informowaniu o torturach stosowanych przez UPA, pod warunkiem, że ktoś to przyzwoicie opracuje i poda z zachowaniem neutralnego punktu widzenia.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,29596,-52.0,-75.5,12,12,"Saddam nie ufał nikomu, jak każdy dyktator.","Saddam ufał nikomu, jak każdy nie dyktator.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,29681,-120.0,-132.0,31,31,"Do wieczora nic się szczególnego nie wydarzyło, oprowadzono je jedynie po Sanktuarium, dokładnie opisując przebieg wszystkich ceremonii i panujące tu zwyczaje.","Nie do wieczora nic się szczególnego wydarzyło, oprowadzono je jedynie po Sanktuarium, dokładnie opisując przebieg wszystkich ceremonii i panujące tu zwyczaje.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,29844,-322.0,-336.0,72,72,"Nic nie drgnęło w twarzy młodego przystojnego barana, nie takich tu widział, co go obchodzi, że ten nie całkiem tu pasujący facet ma oczy błędne, jakby nie wypił jednego koniaku, brandy, szanowny panie, brandy, ohydna wóda, mówią koniak, ha, tylko conajmniej trzy duże.","Nic drgnęło nie w twarzy młodego przystojnego barana, nie takich tu widział, co go obchodzi, że ten nie całkiem tu pasujący facet ma oczy błędne, jakby nie wypił jednego koniaku, brandy, szanowny panie, brandy, ohydna wóda, mówią koniak, ha, tylko conajmniej trzy duże.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,29966,-33.25,-48.0,6,6,Nikt więcej się nie zgłasza.,Nie nikt więcej się zgłasza.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,30221,-34.0,-50.5,8,8,Na szczęście nikomu nic się nie stało.,Nie na szczęście nikomu nic się stało.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,30318,-54.5,-73.0,15,15,"Dziś już nikt nie mówi, że można chrystianizować mieczem.","Nie dziś już nikt mówi, że można chrystianizować mieczem.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,30414,-146.0,-159.0,33,33,"Nic tak nie wychowuje rozwydrzonego małego potwora, nie cywilizuje go, nie wprowadza w świat wyższych wartości jak Porządek i Punktualność.","Nic tak wychowuje rozwydrzonego małego nie potwora, nie cywilizuje go, nie wprowadza w świat wyższych wartości jak Porządek i Punktualność.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,30535,-94.0,-115.5,24,24,"Jak, przez kogo i kiedy zostało to ustalone, nikt nie umiał powiedzieć, niemniej panowała co do tego absolutna pewność.","Nie jak, przez kogo i kiedy zostało to ustalone, nikt umiał powiedzieć, niemniej panowała co do tego absolutna pewność.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,30665,-67.0,-79.5,17,16,"Nikomu wówczas nie przeszkadzało, jeśli za kierownicą siedział facet z nakrytą głową.","Nie nikomu wówczas przeszkadzało, jeśli za kierownicą siedział facet z nakrytą głową.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,30708,-142.0,-157.0,45,45,"Nie byłoby w tym nic złego (w końcu wszystko jest dla ludzi, a ksiądz to też mężczyzna) gdyby nie to, że ksiądz to jednak ksiądz i komu jak komu, ale jemu właśnie nie bardzo wypada, tak przy ludziach.","Byłoby nie w tym nic złego (w końcu wszystko jest dla ludzi, a ksiądz to też mężczyzna) gdyby nie to, że ksiądz to jednak ksiądz i komu jak komu, ale jemu właśnie nie bardzo wypada, tak przy ludziach.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,30734,-42.5,-55.0,6,6,Czemu ryba nic nie gada?,Nie czemu ryba nic gada?,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,30886,-139.0,-148.0,39,37,"Amatorowi bicykla nic się na szczęście nie stało, ale poszkodowany został odwieziony do szpitala przez pogotowie, a straż pożarna szybko uwinęła się przy likwidacji skutków kolizji.","Nie amatorowi bicykla nic się na szczęście stało, ale poszkodowany został odwieziony do szpitala przez pogotowie, a straż pożarna szybko uwinęła się przy likwidacji skutków kolizji.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,30930,-169.0,-182.0,46,46,"I nie byłoby w tym nic nadzwyczajnego, gdyby nie to, że radiomaryjna gazeta z okazji nowego AD 2009 nie życzy niczego swoim czytelnikom, ale chwali się tym, kto i czego pożyczył jej.","I byłoby nie w tym nic nadzwyczajnego, gdyby nie to, że radiomaryjna gazeta z okazji nowego AD 2009 nie życzy niczego swoim czytelnikom, ale chwali się tym, kto i czego pożyczył jej.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,31280,-145.0,-160.0,43,42,"Dalsze oględziny prasy nie wniosły już nic nowego, tyle tylko, że dane o liczbie ofiar i liczbie poszkodowanych odbiegały od siebie w poszczególnych dziennikach, czego nie omieszkał odnotować w tabeli.","Nie dalsze oględziny prasy wniosły już nic nowego, tyle tylko, że dane o liczbie ofiar i liczbie poszkodowanych odbiegały od siebie w poszczególnych dziennikach, czego nie omieszkał odnotować w tabeli.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,31396,-54.5,-85.5,15,15,"Czego jak czego, ale dystansu i wyczucia stylu nigdy mu nie brakowało.","Nie czego jak czego, ale dystansu i wyczucia stylu nigdy mu brakowało.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,32057,-56.5,-68.5,14,14,"Nigdy nie dałam jej odczuć, że nie jest różowo.","Nie nigdy dałam jej odczuć, że nie jest różowo.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,32281,-119.5,-142.0,36,36,"Wielu mieszkańców regionu – zwłaszcza młodych – nigdy nie było w Europie Zachodniej, zaś liberalizacja systemu wizowego bez wątpienia stworzy wiele możliwości kontaktów i wymian.","Nie wielu mieszkańców regionu – zwłaszcza młodych – nigdy było w Europie Zachodniej, zaś liberalizacja systemu wizowego bez wątpienia stworzy wiele możliwości kontaktów i wymian.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,32282,-30.75,-46.25,8,8,Nigdy nie słyszałam o tym człowieku.,Nigdy słyszałam nie o tym człowieku.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,32376,-81.5,-92.5,15,15,Nigdy nie dotykać końcówki kolca urządzenia dostępu do fiolki.,Nigdy dotykać nie końcówki kolca urządzenia dostępu do fiolki.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,32442,-45.5,-63.0,11,11,"Od teraz, nic się nie dzieje bez mojej zgody.","Od teraz, nic się dzieje nie bez mojej zgody.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,32624,-51.0,-60.25,7,7,Żadne nie wyraża... szacunku.,Żadne wyraża... nie szacunku.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,32728,-67.0,-81.5,15,15,"Cóż, nigdy nie rozmawiałem z nią, ale może jej partner tak.","Cóż, nigdy rozmawiałem nie z nią, ale może jej partner tak.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,32755,-44.75,-63.5,8,8,Nikt nigdy nie wrócił z jądra ciemności...,Nikt nigdy wrócił nie z jądra ciemności...,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,32768,-58.0,-79.5,15,15,"Jeśli tak postępujesz, nigdy nie dowiemy się, dlaczego tu jesteśmy.","Jeśli tak postępujesz, nigdy dowiemy nie się, dlaczego tu jesteśmy.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,33262,-62.5,-74.0,10,10,Nigdy nie korzystamy telefonu domowego do tych spraw.,Nigdy korzystamy nie telefonu domowego do tych spraw.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,33316,-51.5,-61.75,17,17,W ciągu ostatnich 24 godzin nie jadłem nic poza hot dogiem.,Nie w ciągu ostatnich 24 godzin jadłem nic poza hot dogiem.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,33355,-66.5,-80.0,9,9,Nic wcześniej nie słyszałem o imprezie Berke.,Nic wcześniej słyszałem nie o imprezie Berke.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,33450,-52.5,-62.25,10,10,Żaden człowiek nie jest do niczego dopóki ma przyjaciela.,Nie żaden człowiek jest do niczego dopóki ma przyjaciela.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,33471,-66.5,-75.0,10,10,Tego przejścia nigdy nie używano - od wieków!,Tego przejścia nigdy używano - nie od wieków!,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,33495,-41.0,-55.5,11,11,"Nikt się nie dowie, co wydarzyło się tamtej nocy.","Nie nikt się dowie, co wydarzyło się tamtej nocy.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,33515,-46.0,-54.75,7,7,Nic nie zrobiłem na tej budowie.,Nic zrobiłem nie na tej budowie.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,33952,-67.0,-77.5,12,12,"""Ten brzydki Tom nas nigdy nie rozdzieli.","Nie ""Ten brzydki Tom nas nigdy rozdzieli.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,34023,-52.75,-76.0,15,15,"Ja bym nigdy nie umówiła się z kimś, kto tak mówi.","Ja bym nigdy umówiła nie się z kimś, kto tak mówi.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,34191,-120.5,-137.0,22,22,"Nikt nie wiwatuje, gdy rozwiążesz równania kwantowe Fuego-Falmana..","Nie nikt wiwatuje, gdy rozwiążesz równania kwantowe Fuego-Falmana..",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,34262,-52.75,-69.0,10,10,Frauberta nigdy by na to nie pozwoliła!,Nie Frauberta nigdy by na to pozwoliła!,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,34289,-53.0,-71.0,11,11,Nikogo nie obchodzi jakaś świnia do wynajęcia.,Nikogo obchodzi jakaś nie świnia do wynajęcia.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-train.conllu,Bielik-1.5B-v3,34949,-41.0,-51.25,9,9,Nigdy nie straciłem z oczu mojego brata.,Nigdy straciłem nie z oczu mojego brata.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-dev.conllu,Bielik-1.5B-v3,35170,-62.0,-66.0,9,9,Nie wytropiła nigdzie wroga na oko.,Wytropiła nigdzie nie wroga na oko.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-dev.conllu,Bielik-1.5B-v3,35180,-31.125,-42.5,6,7,- Nie zauważyłem nic takiego.,- Zauważyłem nie nic takiego.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-dev.conllu,Bielik-1.5B-v3,35258,-26.875,-40.5,6,6,Nikt mu nie przeszkadzał.,Nie nikt mu przeszkadzał.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-dev.conllu,Bielik-1.5B-v3,35304,-70.0,-83.5,13,13,"W pięciu sklepach nic nie znaleziono, przeszukiwania pozostałych trwają.","Nie w pięciu sklepach nic znaleziono, przeszukiwania pozostałych trwają.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-dev.conllu,Bielik-1.5B-v3,35381,-64.0,-74.5,11,11,Nigdy by mężowi coś takiego nie przyszło do głowy!,Nigdy by mężowi coś takiego przyszło nie do głowy!,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-dev.conllu,Bielik-1.5B-v3,35401,-35.0,-42.25,6,6,Nic nie dopowiedziała.,Nie nic dopowiedziała.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-dev.conllu,Bielik-1.5B-v3,35424,-37.75,-39.25,7,7,Ja nic o tym nie wiem.,Nie ja nic o tym wiem.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-dev.conllu,Bielik-1.5B-v3,35675,-80.5,-98.5,16,16,Sam proces projektowania nie różni się w niczym od tego jak to robimy w kraju.,Sam proces projektowania różni nie się w niczym od tego jak to robimy w kraju.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-dev.conllu,Bielik-1.5B-v3,35680,-45.25,-61.25,11,11,Żaden z jej członków nie zasługiwał na specjalne względy.,Żaden z jej członków zasługiwał nie na specjalne względy.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-dev.conllu,Bielik-1.5B-v3,36302,-140.0,-159.0,36,36,"Jeśli działania osłonowe (zwrot akcyzy w określonych przypadkach) rząd uznaje za operację skomplikowaną, nie pozostaje nic innego, jak nasilić walkę z oszustami i przestępcami.","Nie jeśli działania osłonowe (zwrot akcyzy w określonych przypadkach) rząd uznaje za operację skomplikowaną, pozostaje nic innego, jak nasilić walkę z oszustami i przestępcami.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-dev.conllu,Bielik-1.5B-v3,36381,-79.0,-96.0,17,17,Polskich komunistów nie łączyły nigdy żadne specjalne więzy z przywódcami ludowych Chin.,Polskich komunistów łączyły nigdy żadne specjalne nie więzy z przywódcami ludowych Chin.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-dev.conllu,Bielik-1.5B-v3,36833,-46.75,-67.5,9,9,"Nigdy bym nie wziął twojej broni, stary.","Nigdy bym wziął twojej nie broni, stary.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-dev.conllu,Bielik-1.5B-v3,36920,-53.25,-67.5,11,11,Nigdy nie wierz sprzedawcom samochodów i politykom.,Nigdy wierz nie sprzedawcom samochodów i politykom.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-dev.conllu,Bielik-1.5B-v3,36934,-50.0,-62.75,12,12,"Kiedy nic ci nie jest, ale i tak cię boli.","Nie kiedy nic ci jest, ale i tak cię boli.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-dev.conllu,Bielik-1.5B-v3,36949,-47.0,-51.75,9,9,Czy Tobie się tam nigdy nie nudzi?,Nie czy Tobie się tam nigdy nudzi?,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-dev.conllu,Bielik-1.5B-v3,36994,-66.5,-85.5,13,13,Nie widzę jednak żadnego z tych proponowanych środków w programie pracy.,Widzę nie jednak żadnego z tych proponowanych środków w programie pracy.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-dev.conllu,Bielik-1.5B-v3,37060,-72.5,-83.5,14,14,"Nikt z nas nie zabił pana Truchło, czy kucharki.","Nikt z nas zabił nie pana Truchło, czy kucharki.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-dev.conllu,Bielik-1.5B-v3,37096,-88.0,-101.0,19,19,"Nie powiedziała mu nic, kiedy poszedł do szkoły i zgłosił się na miejsce Erniego Holma.","Powiedziała nie mu nic, kiedy poszedł do szkoły i zgłosił się na miejsce Erniego Holma.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-test.conllu,Bielik-1.5B-v3,37389,-76.5,-84.5,24,24,"Nigdy nie przestajemy o Nim mówić, aby Jego imię rozbrzmiewało aż po krańce świata, na wieki wieków.","Nie nigdy przestajemy o Nim mówić, aby Jego imię rozbrzmiewało aż po krańce świata, na wieki wieków.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-test.conllu,Bielik-1.5B-v3,37533,-41.5,-54.0,6,6,Nic nie robi cały dzień.,Nic robi cały nie dzień.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-test.conllu,Bielik-1.5B-v3,37534,-37.5,-39.75,5,5,Ja nic nie robię?,Nie ja nic robię?,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-test.conllu,Bielik-1.5B-v3,37585,-46.25,-51.0,7,7,Nic nie pomaga psikanie.,Nic pomaga nie psikanie.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-test.conllu,Bielik-1.5B-v3,37707,-65.5,-84.5,17,17,"Dlatego nigdy się ich nie kąpie, bo mogą się przeziębić i zginąć.","Nie dlatego nigdy się ich kąpie, bo mogą się przeziębić i zginąć.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-test.conllu,Bielik-1.5B-v3,38132,-25.625,-34.0,6,6,W środku nie było nic.,Nie w środku było nic.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-test.conllu,Bielik-1.5B-v3,38161,-109.5,-124.0,23,23,"Na ich temat nic również nie powiedzieli płatni informatorzy, do których w tej sprawie zwrócili się policjanci prowadzący dochodzenie.","Na ich temat nic również powiedzieli płatni nie informatorzy, do których w tej sprawie zwrócili się policjanci prowadzący dochodzenie.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-test.conllu,Bielik-1.5B-v3,38239,-77.0,-92.5,15,15,Żaden z nich do późnego wieczora nie uzyskał potwierdzenia doniesień Echa Moskwy.,Żaden z nich do późnego wieczora uzyskał nie potwierdzenia doniesień Echa Moskwy.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-test.conllu,Bielik-1.5B-v3,38777,-36.75,-46.25,6,6,I nikt nie pamięta kiedy.,Nie i nikt pamięta kiedy.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-test.conllu,Bielik-1.5B-v3,38825,-68.0,-80.5,22,22,"Przy możliwościach, jakie niesie współczesna medycyna, nikt nie powinien ślepnąć z powodu cukrzycy.","Nie przy możliwościach, jakie niesie współczesna medycyna, nikt powinien ślepnąć z powodu cukrzycy.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-test.conllu,Bielik-1.5B-v3,39080,-51.0,-68.5,14,14,"Nigdy nie uwierzysz, co mój ukochany mąż ma zamiar zrobić.","Nie nigdy uwierzysz, co mój ukochany mąż ma zamiar zrobić.",negative_concord_pairs - _nie_ moved
+pl_pdb-ud-test.conllu,Bielik-1.5B-v3,39135,-65.5,-79.0,15,15,Już dziś nie wiemy właściwie nic o Rewolucji i czasach ją poprzedzających.,Już dziś wiemy właściwie nic nie o Rewolucji i czasach ją poprzedzających.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-test.conllu,Bielik-1.5B-v3,39179,-31.0,-43.0,8,8,Nawet jeśli nic z tego nie wynika.,Nie nawet jeśli nic z tego wynika.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-test.conllu,Bielik-1.5B-v3,39200,-54.5,-72.0,13,12,Głośna muzyka i bycie niemiłym niczego nie rozwiąże.,Nie głośna muzyka i bycie niemiłym niczego rozwiąże.,negative_concord_pairs - _nie_ moved
+pl_pdb-ud-test.conllu,Bielik-1.5B-v3,39302,-48.5,-62.75,9,9,Przynajmniej nikt nie próbował mnie ostatnio powiesić.,Nie przynajmniej nikt próbował mnie ostatnio powiesić.,negative_concord_pairs - _nie_ moved
